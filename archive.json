@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 15, 2026",
+  "updated": "Nov 29, 2026",
   "recipes": [
     {
       "id": "greek-turkey-meatballs-tzatziki-lemon-herb-rice-pickled-onio",
@@ -1291,6 +1291,248 @@
       ],
       "weeks": [
         "Mon 11/2"
+      ]
+    },
+    {
+      "id": "chicken-enchiladas-avocado-romaine-salad",
+      "name": "Chicken Enchiladas with Avocado & Romaine Salad",
+      "source": "https://www.skinnytaste.com/chicken-enchiladas/",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2023/05/Chicken-Enchiladas-2-2.jpg",
+      "protein": "chicken (Monday's)",
+      "mealType": "Baked",
+      "active": "30 min",
+      "blurb": "THE DEAL: no new protein. It uses the second 2 lb of Monday's $2.99/lb chicken, plus BOGO Progresso broth and BOGO Cabot Greek yogurt. Shredded chicken in a smoky tomato-chipotle sauce, rolled in whole wheat flour tortillas and baked under melted cheese, with avocado, yogurt and a crisp lemony salad.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Enchilada sauce (recipe x2, mild)",
+          "items": [
+            "4 garlic cloves, minced",
+            "1 Tbsp chopped chipotle chiles in adobo (recipe x2 would be 2-4 Tbsp)",
+            "3 cups tomato sauce",
+            "1/2 tsp chipotle chile powder",
+            "1 tsp ground cumin",
+            "1 1/2 cups chicken broth",
+            "Salt and pepper"
+          ]
+        },
+        {
+          "group": "Filling (recipe x2)",
+          "items": [
+            "Monday's 2 lb plain chicken, shredded (about 24 oz cooked)",
+            "2 tsp olive oil",
+            "1 large yellow onion, diced (2 cups)",
+            "4 garlic cloves, minced",
+            "1/2 cup chopped cilantro",
+            "2 tsp ground cumin",
+            "1 tsp dried oregano",
+            "1 tsp chipotle chile powder (recipe x2 would be 2 tsp)",
+            "2/3 cup chicken broth",
+            "1 cup tomato sauce",
+            "Salt"
+          ]
+        },
+        {
+          "group": "Assembly",
+          "items": [
+            "16 whole wheat flour tortillas, 7-8 inch",
+            "2 cups shredded Mexican cheese blend",
+            "Cooking spray",
+            "Sliced scallions and cilantro for the top"
+          ]
+        },
+        {
+          "group": "To serve",
+          "items": [
+            "1 avocado, sliced",
+            "Greek yogurt (instead of sour cream)",
+            "Salad: 1 1/2 romaine hearts, 1 cucumber, 1 lb Campari tomatoes, 1/2 red onion, juice of 1 lemon, 2 Tbsp olive oil, salt",
+            "Hot sauce on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oven to 400°F. Shred Monday's chicken with two forks.",
+        "Sauce: in a medium pot, sauté 4 garlic cloves in a little oil for 30 seconds. Add the chipotle in adobo, 1/2 tsp chipotle powder, 1 tsp cumin, 1 1/2 cups broth, 3 cups tomato sauce, salt and pepper. Bring to a boil, then simmer on low 5-10 min.",
+        "Filling: heat 2 tsp oil in a large skillet over medium. Soften the onion and 4 garlic cloves, about 3 min. Add the chicken, cilantro, 2 tsp cumin, oregano, 1 tsp chipotle powder, 1 cup tomato sauce, 2/3 cup broth and a good pinch of salt. Cook 4-5 min, then take it off the heat.",
+        "Spray two 9x13 baking dishes. Put about 1/3 cup of filling in each tortilla, roll it, and set it seam side down, 8 per dish.",
+        "Pour the sauce over both dishes and top each with 1 cup of cheese.",
+        "Cover with foil and bake on the middle rack 20-25 min, until hot through and the cheese has melted.",
+        "While they bake, chop the salad and dress it with lemon, olive oil and salt. Slice the avocado.",
+        "Top the enchiladas with scallions and cilantro. Serve with avocado, a spoonful of Greek yogurt and the salad."
+      ],
+      "weeks": [
+        "Mon 11/30"
+      ]
+    },
+    {
+      "id": "chicken-shawarma-wraps-lemon-garlic-yogurt-rice-cucumber-tom",
+      "name": "Chicken Shawarma Wraps with Lemon-Garlic Yogurt, Rice & Cucumber-Tomato Salad",
+      "source": "https://www.recipetineats.com/chicken-sharwama-middle-eastern/",
+      "image": "https://www.recipetineats.com/tachyon/2017/01/Chicken-Shawarma-Wrap_3.jpg",
+      "protein": "chicken",
+      "mealType": "Skillet + oven",
+      "active": "45 min (10 of it Sunday night)",
+      "blurb": "THE DEAL: Publix boneless skinless chicken breasts, $2.99/lb in the 4-lb+ pack, the cheapest protein in this week's ad. Thin chicken steaks in a cumin, coriander, cardamom and smoked paprika marinade, seared hard and piled into warm pita with garlicky yogurt and a crunchy salad.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Shawarma chicken (recipe x1.5, breast instead of thigh)",
+          "items": [
+            "3 lb chicken breasts, each cut in half horizontally into thin steaks no thicker than 1/2 inch",
+            "2 garlic cloves, minced",
+            "1 1/2 Tbsp ground coriander",
+            "1 1/2 Tbsp ground cumin",
+            "1 1/2 Tbsp ground cardamom",
+            "1/2 tsp cayenne (the recipe's mild option; hot sauce on the side)",
+            "1 Tbsp smoked paprika",
+            "1 Tbsp salt, plus black pepper",
+            "3 Tbsp lemon juice (1 lemon)",
+            "4 1/2 Tbsp olive oil, plus 1-2 Tbsp for the pan"
+          ]
+        },
+        {
+          "group": "Wednesday's chicken (cook tonight, keep plain)",
+          "items": [
+            "2 lb chicken breasts, left whole",
+            "1 Tbsp olive oil, 1 tsp salt, 1 tsp ground cumin, black pepper"
+          ]
+        },
+        {
+          "group": "Lemon-garlic yogurt (our own; the recipe links out to its sauce)",
+          "items": [
+            "1 1/2 cups plain Greek yogurt",
+            "1 garlic clove, grated",
+            "1 tsp ground cumin",
+            "Juice of 1/2 lemon, salt and pepper"
+          ]
+        },
+        {
+          "group": "To serve",
+          "items": [
+            "8 pitas, warmed",
+            "3 cups jasmine or long-grain rice (dry): half tonight, half for Tuesday",
+            "1 1/2 romaine hearts, shredded",
+            "1 lb Campari tomatoes, cut in wedges",
+            "1 hot house cucumber, sliced",
+            "1/2 red onion, sliced very thin",
+            "Juice of 1/2 lemon + 1 Tbsp olive oil for the salad",
+            "Hot sauce on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "(Sunday night or Monday morning) Mix the garlic, coriander, cumin, cardamom, cayenne, smoked paprika, salt, pepper, lemon juice and 4 1/2 Tbsp oil in a large zip bag. Add the 3 lb of thin chicken steaks, massage to coat, and refrigerate at least 3 hours, up to 24.",
+        "About 5:15, heat the oven to 425°F and start the 3 cups of rice.",
+        "Rub the 2 lb of whole plain breasts with 1 Tbsp oil, 1 tsp salt, 1 tsp cumin and pepper. Bake on a foil-lined sheet pan 18-22 min, until 165°F in the thickest part. These are Wednesday's.",
+        "Stir the yogurt sauce together and refrigerate. Toss the romaine, tomatoes, cucumber and red onion with lemon juice, 1 Tbsp oil and a pinch of salt.",
+        "Heat 1 Tbsp oil in your largest skillet over HIGH heat. Cook the marinated chicken in batches, without crowding, about 2 min per side until charred at the edges and cooked through. Rest under loose foil 5 min, then slice.",
+        "Warm the pitas in the oven for 2 min, wrapped in foil.",
+        "Serve: smear a pita with yogurt sauce, add salad and chicken, and roll it up. Rice on the side. Hot sauce for whoever wants it.",
+        "Before bed: cool the plain chicken and refrigerate it whole. Refrigerate half the rice (about 4-5 cups) for Tuesday. Move 2 lb of shrimp (one bag plus a third of the second) to the fridge to thaw."
+      ],
+      "weeks": [
+        "Mon 11/30"
+      ]
+    },
+    {
+      "id": "shrimp-stir-fry-asparagus-peppers-over-rice",
+      "name": "Shrimp Stir Fry with Asparagus & Peppers over Rice",
+      "source": "https://www.skinnytaste.com/shrimp-stir-fry/",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2024/02/Shrimp-StirFry-15-1.jpg",
+      "protein": "shrimp",
+      "mealType": "Stir-fry",
+      "active": "20 min",
+      "blurb": "THE DEAL: Publix peeled & deveined white shrimp, jumbo, 24-oz bag, buy one get one free, plus the tricolor pepper 3-pack at $3.99. Shrimp seared in a hot pan with asparagus and peppers in a glossy soy, ginger and rice vinegar sauce. Fastest night of the week because the rice is already cooked.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Sauce (recipe x1.6)",
+          "items": [
+            "3 Tbsp water",
+            "1 1/2 Tbsp cornstarch",
+            "6 Tbsp low-sodium soy sauce",
+            "3 Tbsp rice vinegar",
+            "1 1/2 Tbsp brown sugar",
+            "1 Tbsp minced fresh ginger + 3 garlic cloves, minced",
+            "Sriracha on the side (recipe's optional 2 tsp, left out for the kids)"
+          ]
+        },
+        {
+          "group": "Stir fry",
+          "items": [
+            "2 lb jumbo shrimp, peeled, thawed and patted very dry",
+            "2 Tbsp sesame or vegetable oil, divided",
+            "1 lb asparagus, woody ends snapped off, cut in 1-inch pieces",
+            "3 bell peppers (the tricolor pack), cut in 1-inch pieces"
+          ]
+        },
+        {
+          "group": "To serve",
+          "items": [
+            "Monday's rice, about 4-5 cups, reheated",
+            "3 scallions, sliced, and a handful of cilantro (our addition)",
+            "1 tsp toasted sesame seeds"
+          ]
+        }
+      ],
+      "directions": [
+        "Whisk the water and cornstarch until smooth, then stir in the soy sauce, rice vinegar, brown sugar, ginger and garlic.",
+        "Reheat Monday's rice: microwave it covered with a splash of water, 3-4 min, stirring once.",
+        "Heat 1 Tbsp oil in your largest skillet or wok over high heat until nearly smoking. Add half the shrimp in one layer and cook about 2 min, stirring once or twice, until mostly pink. Move to a plate. Repeat with the remaining oil and shrimp, and move those to the plate too.",
+        "Add the asparagus and peppers to the hot pan and stir-fry 2-3 min, until bright and crisp-tender (the recipe's 1 min is for a single batch; this is a bigger pile).",
+        "Return all the shrimp to the pan. Stir the sauce again, pour it in, and cook 30-60 seconds, until glossy and starting to thicken.",
+        "Serve over rice with scallions, cilantro and sesame seeds. Sriracha at the table."
+      ],
+      "weeks": [
+        "Mon 11/30"
+      ]
+    },
+    {
+      "id": "zuppa-toscana-italian-sausage-kale-potatoes",
+      "name": "Zuppa Toscana with Italian Sausage, Kale & Potatoes",
+      "source": "https://www.wellplated.com/zuppa-toscana/",
+      "image": "https://www.wellplated.com/wp-content/uploads/2026/10/Best-Zuppa-Toscana-Olive-Garden-Copycat-Recipe.jpg",
+      "protein": "pork",
+      "mealType": "Soup",
+      "active": "35 min",
+      "blurb": "THE DEAL: Publix Italian pork sausage, mild, 16-oz bulk pack at $4.69, plus BOGO Progresso broth. Browned sausage, soft potatoes and a big pile of kale in a lightly creamy broth, finished with lemon. One pot, with crusty bread for dunking.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Soup (recipe x2)",
+          "items": [
+            "1 Tbsp olive oil",
+            "2 lb mild Italian pork sausage, bulk",
+            "2 medium yellow onions, diced 1/4 inch",
+            "6 garlic cloves, minced",
+            "1 tsp kosher salt, plus more to taste",
+            "1/2 tsp black pepper",
+            "12 cups chicken broth (3 cartons)",
+            "2 large russet potatoes (about 20 oz), peeled and cut in 1/4-inch cubes",
+            "2 bunches curly kale, stems removed, chopped (about 12 cups)",
+            "1 cup half-and-half",
+            "4 Tbsp lemon juice (about 2 lemons)"
+          ]
+        },
+        {
+          "group": "To serve",
+          "items": [
+            "Crusty bread, warmed",
+            "Red pepper flakes on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oil in your biggest pot over medium. Add the sausage and cook, breaking it up, until browned and crisp in spots, about 8 min for this amount. Lift it out with a slotted spoon onto a paper towel-lined plate. Pour off all but about 1 Tbsp of the fat.",
+        "Add the onions and cook, stirring, until soft and translucent, about 5 min. Add the garlic, salt and pepper and cook 1 min.",
+        "Add the broth and potatoes. Bring to a rapid simmer over high heat, then lower the heat, partly cover, and simmer 6-8 min, until the potatoes are fork-tender (longer if you cut them bigger than 1/4 inch).",
+        "Turn off the heat. Partly puree the soup with an immersion blender, or blend about 4 cups in a blender (lid vented, covered with a towel) and pour it back. This is what makes it creamy without much cream.",
+        "Bring back to a simmer. Add the sausage and kale and cook, stirring the kale under, until just wilted, 2-3 min.",
+        "Stir in the half-and-half and lemon juice. Taste and add salt and pepper. Serve with warm bread, with pepper flakes at the table."
+      ],
+      "weeks": [
+        "Mon 11/30"
       ]
     },
     {

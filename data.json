@@ -1,41 +1,53 @@
 {
- "week": "Mon 11/16",
- "generated": "Nov 15, 2026",
+ "week": "Mon 11/30",
+ "generated": "Nov 29, 2026",
  "servings": 4,
  "store": "Publix",
  "pantryTitle": "Probably have (check before you leave)",
- "reuse": "Monday's $4.99/lb pork does two nights. Roast all 4 tenderloins on Monday: 2 get the honey garlic glaze, and 2 stay plain and go into Wednesday's noodle bowls, so Wednesday needs no raw meat. Monday also makes Wednesday's pickled carrots, which need 2 hours, while the oven runs. Wednesday makes Thursday's chimichurri so it can rest overnight, and the same chimichurri dresses Thursday's salad. Shared produce: limes and cilantro (Tue + Wed), hot house cucumbers and romaine (Wed + Thu), Campari tomatoes (Tue + Thu), and jalapeños on the side (Tue + Wed). Deals behind the menu: pork tenderloin $4.99/lb, P&D white shrimp 24 oz $13.49, inside skirt steak $11.99/lb.",
+ "reuse": "Monday's $2.99/lb chicken does two nights. Cook all 5 lb on Monday: 3 lb as shawarma, and 2 lb baked plain, which becomes Wednesday's enchilada filling, so Wednesday needs no raw meat. Monday's triple pot of rice also covers Tuesday's stir-fry. The BOGO broth splits between Wednesday's enchilada sauce and Thursday's soup. Shared produce: romaine, cucumbers, Campari tomatoes and Greek yogurt (Mon + Wed), lemons (Mon + Wed + Thu), scallions and cilantro (Tue + Wed), yellow onions (Wed + Thu), garlic all week. Deals behind the menu: Publix chicken breasts $2.99/lb, Publix jumbo white shrimp BOGO, Publix Italian sausage $4.69/lb, Progresso broth BOGO.",
  "sections": [
   {
    "name": "Produce",
    "items": [
     {
-     "text": "2 bunches broccoli",
-     "tags": [
-      "Mon"
-     ],
-     "flag": "DEAL 2 for $6"
-    },
-    {
-     "text": "4 large carrots",
+     "text": "1 pack romaine hearts, 3-ct",
      "tags": [
       "Mon",
       "Wed"
      ],
-     "flag": "Pickled Mon, eaten Wed"
+     "flag": "Half Mon, half Wed"
     },
     {
-     "text": "1 bag organic bell peppers, 2-ct + 2 green bell peppers",
+     "text": "2 hot house cucumbers",
      "tags": [
-      "Tue"
+      "Mon",
+      "Wed"
      ],
-     "flag": "DEAL $4.99 for the 2-ct"
+     "flag": "DEAL 2 for $4"
     },
     {
-     "text": "2 yellow onions",
+     "text": "2 packs Campari tomatoes, 1 lb",
      "tags": [
-      "Tue"
+      "Mon",
+      "Wed"
+     ],
+     "flag": "DEAL 2 for $7. 1 Mon, 1 Wed"
+    },
+    {
+     "text": "1 red onion",
+     "tags": [
+      "Mon",
+      "Wed"
      ]
+    },
+    {
+     "text": "5 lemons",
+     "tags": [
+      "Mon",
+      "Wed",
+      "Thu"
+     ],
+     "flag": "2 Mon, 1 Wed, 2 Thu"
     },
     {
      "text": "2 heads garlic",
@@ -45,15 +57,33 @@
       "Wed",
       "Thu"
      ],
-     "flag": "About 18 cloves across the week"
+     "flag": "About 20 cloves across the week"
     },
     {
-     "text": "5 limes",
+     "text": "1 bunch asparagus, about 1 lb",
+     "tags": [
+      "Tue"
+     ]
+    },
+    {
+     "text": "1 pack Publix tricolor peppers, 3-ct",
+     "tags": [
+      "Tue"
+     ],
+     "flag": "DEAL $3.99"
+    },
+    {
+     "text": "1 small piece fresh ginger",
+     "tags": [
+      "Tue"
+     ]
+    },
+    {
+     "text": "1 bunch scallions",
      "tags": [
       "Tue",
       "Wed"
-     ],
-     "flag": "2 Tue, 3 Wed"
+     ]
     },
     {
      "text": "1 bunch cilantro",
@@ -63,64 +93,50 @@
      ]
     },
     {
-     "text": "1 bunch mint",
+     "text": "1 tropical (Florida) avocado",
      "tags": [
       "Wed"
+     ],
+     "flag": "DEAL 2 for $5. Keep it whole until Wed"
+    },
+    {
+     "text": "1 bag Publix yellow onions, 3 lb",
+     "tags": [
+      "Wed",
+      "Thu"
+     ],
+     "flag": "DEAL $3.99. 1 large Wed, 2 Thu"
+    },
+    {
+     "text": "2 bunches curly kale (or 2 bags chopped kale, 12 oz)",
+     "tags": [
+      "Thu"
      ]
     },
     {
-     "text": "1 bunch flat-leaf parsley",
+     "text": "2 large russet potatoes, about 20 oz",
      "tags": [
       "Thu"
      ],
-     "flag": "Made into chimichurri on Wed night"
-    },
+     "flag": "Or the 5-lb bag, DEAL $3.99"
+    }
+   ]
+  },
+  {
+   "name": "Bakery",
+   "items": [
     {
-     "text": "2 Florida (tropical) avocados",
+     "text": "2 packs pita bread (8 pitas)",
      "tags": [
-      "Tue",
-      "Wed"
-     ],
-     "flag": "BOGO. 1 Tue; keep the 2nd WHOLE for Wed bowls"
+      "Mon"
+     ]
     },
     {
-     "text": "2 jalapeños",
-     "tags": [
-      "Tue",
-      "Wed"
-     ],
-     "flag": "Heat on the side for the adults"
-    },
-    {
-     "text": "2 hot house cucumbers",
-     "tags": [
-      "Wed",
-      "Thu"
-     ],
-     "flag": "DEAL 3 for $5"
-    },
-    {
-     "text": "1 pack romaine hearts, 3-ct",
-     "tags": [
-      "Wed",
-      "Thu"
-     ],
-     "flag": "2 Wed, 1 Thu"
-    },
-    {
-     "text": "2 packs Campari tomatoes, 1 lb",
-     "tags": [
-      "Tue",
-      "Thu"
-     ],
-     "flag": "BOGO. 1 Tue, 1 Thu"
-    },
-    {
-     "text": "1 bag Publix gold potatoes, 5 lb",
+     "text": "1 crusty Italian or sourdough loaf",
      "tags": [
       "Thu"
      ],
-     "flag": "DEAL $4.99. Thu uses 3 lb, rest keeps"
+     "flag": "Freeze it until Thu, or pick it up fresh midweek"
     }
    ]
   },
@@ -128,26 +144,26 @@
    "name": "Meat & Seafood",
    "items": [
     {
-     "text": "4 Publix extra lean pork tenderloins (about 4 lb)",
+     "text": "5 lb Publix boneless skinless chicken breasts (the 4-lb+ family pack)",
      "tags": [
       "Mon",
       "Wed"
      ],
-     "flag": "DEAL $4.99/lb. 2 Mon, 2 Wed"
+     "flag": "DEAL $2.99/lb. 3 lb Mon, 2 lb cooked Mon for Wed"
     },
     {
-     "text": "2 bags Publix white shrimp, peeled & deveined, large, 24 oz frozen",
+     "text": "2 bags Publix peeled & deveined white shrimp, jumbo, 24 oz frozen",
      "tags": [
       "Tue"
      ],
-     "flag": "DEAL $13.49 each. Cook 2 lb Tue; rest stays frozen"
+     "flag": "BOGO FREE. Cook 2 lb Tue; the last 1 lb stays frozen"
     },
     {
-     "text": "2.5 lb inside skirt steak",
+     "text": "2 packs Publix Italian pork sausage, MILD, bulk 16 oz",
      "tags": [
       "Thu"
      ],
-     "flag": "DEAL $11.99/lb"
+     "flag": "DEAL $4.69 each"
     }
    ]
   },
@@ -155,16 +171,25 @@
    "name": "Dairy & Eggs",
    "items": [
     {
-     "text": "1 tub plain Greek yogurt, 16 oz",
+     "text": "1 tub Cabot plain Greek yogurt, 32 oz",
      "tags": [
-      "Tue"
+      "Mon",
+      "Wed"
+     ],
+     "flag": "BOGO FREE. You need one; the second tub is free if you want it"
+    },
+    {
+     "text": "1 bag shredded Mexican cheese blend, 8 oz",
+     "tags": [
+      "Wed"
      ]
     },
     {
-     "text": "1 small tub crumbled feta",
+     "text": "1 pint half-and-half",
      "tags": [
-      "Tue"
-     ]
+      "Thu"
+     ],
+     "flag": "Soup uses 1 cup"
     }
    ]
   },
@@ -172,38 +197,38 @@
    "name": "Center Aisles",
    "items": [
     {
-     "text": "2 bags La Banderita flour tortillas, soft taco 10-ct",
-     "tags": [
-      "Tue"
-     ],
-     "flag": "BOGO. FLOUR, not corn"
-    },
-    {
-     "text": "Rice vermicelli noodles, about 12 oz",
+     "text": "2 packs whole wheat FLOUR tortillas, 7-8 inch (16 total)",
      "tags": [
       "Wed"
      ],
-     "flag": "Asian aisle. Rice noodles, NOT bean thread/glass noodles"
+     "flag": "FLOUR, not corn"
     },
     {
-     "text": "1 bottle rice vinegar",
+     "text": "2 cans tomato sauce, 15 oz + 1 can, 8 oz",
      "tags": [
-      "Mon",
       "Wed"
      ]
     },
     {
-     "text": "1 bottle fish sauce",
-     "tags": [
-      "Wed"
-     ],
-     "flag": "Skip if you have one"
-    },
-    {
-     "text": "1 small bag unsalted peanuts",
+     "text": "1 small can chipotle chiles in adobo",
      "tags": [
       "Wed"
      ]
+    },
+    {
+     "text": "4 cartons Progresso chicken broth, 32 oz",
+     "tags": [
+      "Wed",
+      "Thu"
+     ],
+     "flag": "BOGO FREE (pay for 2). 1 Wed, 3 Thu"
+    },
+    {
+     "text": "1 jar ground cardamom",
+     "tags": [
+      "Mon"
+     ],
+     "flag": "Skip if you have it"
     }
    ]
   }
@@ -216,265 +241,293 @@
    ]
   },
   {
-   "text": "Honey (1/2 cup), soy sauce, cider vinegar, paprika, garlic powder",
+   "text": "Jasmine or long-grain rice, 3 cups",
    "tags": [
-    "Mon"
+    "Mon",
+    "Tue"
    ]
   },
   {
-   "text": "Jasmine rice, 2 cups",
-   "tags": [
-    "Mon"
-   ]
-  },
-  {
-   "text": "Sugar, about 1 cup",
+   "text": "Ground cumin (about 3 Tbsp total)",
    "tags": [
     "Mon",
     "Wed"
    ]
   },
   {
-   "text": "Cumin, chili powder, chipotle chile powder",
+   "text": "Ground coriander, smoked paprika, cayenne",
+   "tags": [
+    "Mon"
+   ]
+  },
+  {
+   "text": "Soy sauce (6 Tbsp), rice vinegar, brown sugar, cornstarch, sesame or vegetable oil, sesame seeds",
    "tags": [
     "Tue"
    ]
   },
   {
-   "text": "Red wine vinegar (6 Tbsp), red pepper flakes",
+   "text": "Dried oregano, chipotle chile powder, cooking spray, foil",
    "tags": [
-    "Thu"
+    "Wed"
    ]
   },
   {
-   "text": "Hot sauce or sriracha, foil",
+   "text": "Sriracha or hot sauce, red pepper flakes (heat on the side)",
    "tags": [
+    "Mon",
     "Tue",
-    "Wed"
+    "Wed",
+    "Thu"
    ]
   }
  ],
  "dinners": [
   {
    "day": "Mon",
-   "name": "Honey Garlic Pork Tenderloin with Jasmine Rice & Roasted Broccoli",
-   "protein": "pork",
+   "name": "Chicken Shawarma Wraps with Lemon-Garlic Yogurt, Rice & Cucumber-Tomato Salad",
+   "protein": "chicken",
    "mealType": "Skillet + oven",
-   "blurb": "THE DEAL: Publix extra lean pork tenderloin, $4.99/lb, the best protein value in this week's ad. Seared pork glazed in a sticky honey garlic and cider vinegar sauce, with charred broccoli and jasmine rice.",
+   "blurb": "THE DEAL: Publix boneless skinless chicken breasts, $2.99/lb in the 4-lb+ pack, the cheapest protein in this week's ad. Thin chicken steaks in a cumin, coriander, cardamom and smoked paprika marinade, seared hard and piled into warm pita with garlicky yogurt and a crunchy salad.",
    "serves": 4,
-   "active": "35 min",
-   "total": "1 hr",
-   "warn": "COOK ONCE, EAT TWICE: roast all 4 tenderloins. Glaze 2 for tonight and leave 2 plain for Wednesday. Make Wednesday's pickled carrots first. TONIGHT: move one shrimp bag to the fridge to thaw for Tuesday.",
-   "image": "https://www.recipetineats.com/tachyon/2019/05/Honey-Garlic-Pork-Tenderloin_1.jpg",
-   "alt": "Sliced pork tenderloin glazed with a glossy honey garlic sauce in a skillet",
+   "active": "45 min (10 of it Sunday night)",
+   "total": "45 min + at least 3 hr marinating",
+   "warn": "START SUNDAY NIGHT (or Monday morning): the chicken needs at least 3 hours in the marinade. COOK ONCE, EAT TWICE: bake the 2 lb of plain chicken for Wednesday's enchiladas tonight, and cook 3 cups of rice so half covers Tuesday. TONIGHT: move one bag of shrimp plus a third of the second bag to the fridge to thaw.",
+   "image": "https://www.recipetineats.com/tachyon/2017/01/Chicken-Shawarma-Wrap_3.jpg",
+   "alt": "Chicken shawarma wrap in flatbread with lettuce, tomato and yogurt sauce",
    "ingredients": [
     {
-     "group": "Pork (4 tenderloins: 2 tonight, 2 for Wed)",
+     "group": "Shawarma chicken (recipe x1.5, breast instead of thigh)",
      "items": [
-      "4 pork tenderloins, about 4 lb total",
-      "Rub, doubled to cover all 4: 1 tsp garlic powder, 1 tsp paprika, 1 tsp salt, 1 tsp black pepper",
-      "3 Tbsp olive oil, divided",
-      "3 garlic cloves, very finely chopped"
+      "3 lb chicken breasts, each cut in half horizontally into thin steaks no thicker than 1/2 inch",
+      "2 garlic cloves, minced",
+      "1 1/2 Tbsp ground coriander",
+      "1 1/2 Tbsp ground cumin",
+      "1 1/2 Tbsp ground cardamom",
+      "1/2 tsp cayenne (the recipe's mild option; hot sauce on the side)",
+      "1 Tbsp smoked paprika",
+      "1 Tbsp salt, plus black pepper",
+      "3 Tbsp lemon juice (1 lemon)",
+      "4 1/2 Tbsp olive oil, plus 1-2 Tbsp for the pan"
      ]
     },
     {
-     "group": "Honey garlic sauce (as written, for tonight's 2)",
+     "group": "Wednesday's chicken (cook tonight, keep plain)",
      "items": [
-      "3 Tbsp cider vinegar",
-      "1 1/2 Tbsp soy sauce",
-      "1/2 cup honey"
+      "2 lb chicken breasts, left whole",
+      "1 Tbsp olive oil, 1 tsp salt, 1 tsp ground cumin, black pepper"
      ]
     },
     {
-     "group": "Sides",
+     "group": "Lemon-garlic yogurt (our own; the recipe links out to its sauce)",
      "items": [
-      "2 bunches broccoli, cut into florets",
-      "2 Tbsp olive oil, salt, pepper",
-      "2 cups jasmine rice"
-     ]
-    },
-    {
-     "group": "Wednesday's pickled carrots (make tonight)",
-     "items": [
-      "4 large carrots, cut into thin batons",
-      "1 1/2 cups boiling water",
-      "1/2 cup sugar",
-      "4 tsp kosher salt",
-      "3/4 cup rice vinegar"
-     ]
-    }
-   ],
-   "directions": [
-    "About 5:00, make Wednesday's pickles: stir the sugar and salt into 1 1/2 cups boiling water until dissolved, add the rice vinegar, and drop in the carrot batons so they're just covered. Cool, cover and refrigerate for Wednesday.",
-    "Start the jasmine rice. Heat the oven to 350°F.",
-    "Toss the broccoli with 2 Tbsp oil, salt and pepper on a sheet pan and put it on the lower rack. It roasts about 25 min while the pork cooks.",
-    "Stir the cider vinegar, soy sauce and honey together in a bowl. Mix the rub and rub it all over the 4 tenderloins.",
-    "Heat 1 1/2 Tbsp oil in a large ovenproof skillet over high heat. Sear 2 tenderloins (tonight's) until golden on all sides, about 5 min. Push them to one side, add the garlic and cook until golden. Pour in the sauce, turn the pork once, and put the skillet in the oven.",
-    "Sear the other 2 tenderloins in a second pan with the remaining 1 1/2 Tbsp oil. Put them on a sheet pan with NO sauce and into the oven alongside.",
-    "Roast 15-18 min, until the center reads 155°F (the recipe's target; 145°F is safe if you like it pinker).",
-    "Rest tonight's pork on a plate under loose foil for 5 min. Broil the broccoli 2 min for char. Simmer the skillet sauce over medium-high about 3 min, until it's a thin syrup. Return the pork, turn it to coat, and slice it thick. Serve with rice, broccoli and extra sauce.",
-    "Cool the 2 plain tenderloins, wrap them whole (unsliced stays juicier), and refrigerate for Wednesday. Move one bag of shrimp to the fridge for Tuesday."
-   ],
-   "reuse": "Makes Wednesday's protein (2 plain tenderloins) and Wednesday's pickled carrots.",
-   "source": "https://www.recipetineats.com/pork-tenderloin-with-honey-garlic-sauce/"
-  },
-  {
-   "day": "Tue",
-   "name": "Shrimp Fajitas with Flour Tortillas, Avocado & Lime Yogurt",
-   "protein": "shrimp",
-   "mealType": "Skillet",
-   "blurb": "THE DEAL: Publix peeled & deveined white shrimp, large, 24 oz, $13.49 (about $9/lb), plus BOGO La Banderita flour tortillas and BOGO Florida avocados. Cumin-chili shrimp seared hard, with blistered peppers and onions. Fastest night of the week.",
-   "serves": 4,
-   "active": "25 min",
-   "total": "30 min",
-   "warn": "Recipe scaled 2x (2 lb shrimp) so Paul gets about 8 oz. Cook in 2 batches so the shrimp sear instead of steaming. FLOUR tortillas only. The recipe card allows corn, and Gina won't eat corn.",
-   "image": "https://www.wellplated.com/wp-content/uploads/2024/01/Best-Shrimp-Fajitas.jpg",
-   "alt": "Shrimp fajitas with peppers and onions in flour tortillas with avocado and cilantro",
-   "ingredients": [
-    {
-     "group": "Shrimp & vegetables (recipe x2)",
-     "items": [
-      "2 lb large shrimp, peeled, deveined, tails off, thawed (bag 1 + 8 oz of bag 2)",
-      "5 Tbsp olive oil, divided",
-      "4 tsp ground cumin, divided",
-      "2 tsp chili powder, divided",
-      "1/2 tsp chipotle chile powder, divided (recipe uses 1 tsp at 2x; halved for the kids)",
-      "2 tsp kosher salt, divided",
-      "2 limes (zest, plus about 4 Tbsp juice)",
-      "4 garlic cloves, minced",
-      "2 red/organic bell peppers + 2 green bell peppers, in 1/4-inch strips",
-      "2 yellow onions, halved and sliced 1/4 inch"
+      "1 1/2 cups plain Greek yogurt",
+      "1 garlic clove, grated",
+      "1 tsp ground cumin",
+      "Juice of 1/2 lemon, salt and pepper"
      ]
     },
     {
      "group": "To serve",
      "items": [
-      "12-16 flour tortillas",
-      "1 Florida avocado, sliced",
-      "1 cup plain Greek yogurt (stir in a squeeze of lime)",
-      "Crumbled feta",
-      "1 Campari tomato pack, diced",
-      "Chopped cilantro",
-      "Sliced jalapeño and hot sauce on the side"
+      "8 pitas, warmed",
+      "3 cups jasmine or long-grain rice (dry): half tonight, half for Tuesday",
+      "1 1/2 romaine hearts, shredded",
+      "1 lb Campari tomatoes, cut in wedges",
+      "1 hot house cucumber, sliced",
+      "1/2 red onion, sliced very thin",
+      "Juice of 1/2 lemon + 1 Tbsp olive oil for the salad",
+      "Hot sauce on the side"
      ]
     }
    ],
    "directions": [
-    "Pat the shrimp dry. Toss them in a big bowl with 1 Tbsp oil, 2 tsp cumin, 1 tsp chili powder, 1/4 tsp chipotle and 1 tsp salt. Zest both limes over the bowl and toss again.",
-    "Wrap the tortillas in foil and warm them in a 300°F oven.",
-    "Heat 1 Tbsp oil in your largest skillet over medium-high. Add half the peppers and onions with half the remaining cumin, chili powder, chipotle and salt. Cook 6-8 min, until soft and browned in spots. Stir in half the garlic for 30 seconds, then move to a platter. Repeat with the second half (1 Tbsp oil).",
-    "Add 1 Tbsp oil and heat until shimmering. Spread half the shrimp in one layer and sear about 3 min total, until opaque and curled into a C. Don't overcook. Repeat with the last 1 Tbsp oil and the remaining shrimp.",
-    "Pile the shrimp on the platter with the vegetables and squeeze the lime juice over everything.",
-    "Serve with warm flour tortillas, avocado, lime yogurt, feta, tomato and cilantro. Jalapeño and hot sauce go on the side."
+    "(Sunday night or Monday morning) Mix the garlic, coriander, cumin, cardamom, cayenne, smoked paprika, salt, pepper, lemon juice and 4 1/2 Tbsp oil in a large zip bag. Add the 3 lb of thin chicken steaks, massage to coat, and refrigerate at least 3 hours, up to 24.",
+    "About 5:15, heat the oven to 425°F and start the 3 cups of rice.",
+    "Rub the 2 lb of whole plain breasts with 1 Tbsp oil, 1 tsp salt, 1 tsp cumin and pepper. Bake on a foil-lined sheet pan 18-22 min, until 165°F in the thickest part. These are Wednesday's.",
+    "Stir the yogurt sauce together and refrigerate. Toss the romaine, tomatoes, cucumber and red onion with lemon juice, 1 Tbsp oil and a pinch of salt.",
+    "Heat 1 Tbsp oil in your largest skillet over HIGH heat. Cook the marinated chicken in batches, without crowding, about 2 min per side until charred at the edges and cooked through. Rest under loose foil 5 min, then slice.",
+    "Warm the pitas in the oven for 2 min, wrapped in foil.",
+    "Serve: smear a pita with yogurt sauce, add salad and chicken, and roll it up. Rice on the side. Hot sauce for whoever wants it.",
+    "Before bed: cool the plain chicken and refrigerate it whole. Refrigerate half the rice (about 4-5 cups) for Tuesday. Move 2 lb of shrimp (one bag plus a third of the second) to the fridge to thaw."
    ],
-   "reuse": "Shares cilantro, limes and jalapeños with Wed, and a Campari tomato pack with Thu. The second avocado stays whole for Wednesday. The leftover 1 lb of shrimp stays in the freezer.",
-   "source": "https://www.wellplated.com/shrimp-fajitas/"
+   "reuse": "Makes Wednesday's enchilada chicken (2 lb plain) and Tuesday's rice. Shares romaine, cucumber, Campari tomatoes, red onion and Greek yogurt with Wed, and lemons with Wed and Thu.",
+   "source": "https://www.recipetineats.com/chicken-sharwama-middle-eastern/"
+  },
+  {
+   "day": "Tue",
+   "name": "Shrimp Stir Fry with Asparagus & Peppers over Rice",
+   "protein": "shrimp",
+   "mealType": "Stir-fry",
+   "blurb": "THE DEAL: Publix peeled & deveined white shrimp, jumbo, 24-oz bag, buy one get one free, plus the tricolor pepper 3-pack at $3.99. Shrimp seared in a hot pan with asparagus and peppers in a glossy soy, ginger and rice vinegar sauce. Fastest night of the week because the rice is already cooked.",
+   "serves": 4,
+   "active": "20 min",
+   "total": "20 min",
+   "warn": "Recipe scaled 1.6x to 2 lb shrimp so Paul gets about 8 oz. Cook the shrimp in 2 batches so they sear instead of steaming. Sriracha is left out of the sauce and goes on the table. The sauce is thickened with cornstarch (a starch, treated the same as in earlier weeks; no corn kernels anywhere).",
+   "image": "https://www.skinnytaste.com/wp-content/uploads/2024/02/Shrimp-StirFry-15-1.jpg",
+   "alt": "Shrimp stir fry with asparagus and red bell pepper in a skillet",
+   "ingredients": [
+    {
+     "group": "Sauce (recipe x1.6)",
+     "items": [
+      "3 Tbsp water",
+      "1 1/2 Tbsp cornstarch",
+      "6 Tbsp low-sodium soy sauce",
+      "3 Tbsp rice vinegar",
+      "1 1/2 Tbsp brown sugar",
+      "1 Tbsp minced fresh ginger + 3 garlic cloves, minced",
+      "Sriracha on the side (recipe's optional 2 tsp, left out for the kids)"
+     ]
+    },
+    {
+     "group": "Stir fry",
+     "items": [
+      "2 lb jumbo shrimp, peeled, thawed and patted very dry",
+      "2 Tbsp sesame or vegetable oil, divided",
+      "1 lb asparagus, woody ends snapped off, cut in 1-inch pieces",
+      "3 bell peppers (the tricolor pack), cut in 1-inch pieces"
+     ]
+    },
+    {
+     "group": "To serve",
+     "items": [
+      "Monday's rice, about 4-5 cups, reheated",
+      "3 scallions, sliced, and a handful of cilantro (our addition)",
+      "1 tsp toasted sesame seeds"
+     ]
+    }
+   ],
+   "directions": [
+    "Whisk the water and cornstarch until smooth, then stir in the soy sauce, rice vinegar, brown sugar, ginger and garlic.",
+    "Reheat Monday's rice: microwave it covered with a splash of water, 3-4 min, stirring once.",
+    "Heat 1 Tbsp oil in your largest skillet or wok over high heat until nearly smoking. Add half the shrimp in one layer and cook about 2 min, stirring once or twice, until mostly pink. Move to a plate. Repeat with the remaining oil and shrimp, and move those to the plate too.",
+    "Add the asparagus and peppers to the hot pan and stir-fry 2-3 min, until bright and crisp-tender (the recipe's 1 min is for a single batch; this is a bigger pile).",
+    "Return all the shrimp to the pan. Stir the sauce again, pour it in, and cook 30-60 seconds, until glossy and starting to thicken.",
+    "Serve over rice with scallions, cilantro and sesame seeds. Sriracha at the table."
+   ],
+   "reuse": "Eats Monday's rice. Shares scallions and cilantro with Wed. The leftover 1 lb of shrimp stays in the freezer.",
+   "source": "https://www.skinnytaste.com/shrimp-stir-fry/"
   },
   {
    "day": "Wed",
-   "name": "Vietnamese Pork Noodle Bowls with Pickled Carrots & Nuoc Cham",
-   "protein": "pork (Monday's)",
-   "mealType": "Noodle bowl",
-   "blurb": "THE DEAL: no new protein. It uses Monday's $4.99/lb tenderloin, plus DEAL hot house cucumbers 3/$5. Cool rice noodles, crunchy lettuce and cucumber, Monday's pickles, mint, cilantro and peanuts, with charred sliced pork and a bright fish sauce-lime dressing.",
+   "name": "Chicken Enchiladas with Avocado & Romaine Salad",
+   "protein": "chicken (Monday's)",
+   "mealType": "Baked",
+   "blurb": "THE DEAL: no new protein. It uses the second 2 lb of Monday's $2.99/lb chicken, plus BOGO Progresso broth and BOGO Cabot Greek yogurt. Shredded chicken in a smoky tomato-chipotle sauce, rolled in whole wheat flour tortillas and baked under melted cheese, with avocado, yogurt and a crisp lemony salad.",
    "serves": 4,
-   "active": "25 min",
-   "total": "30 min",
-   "warn": "Uses Monday's 2 plain tenderloins in place of the recipe's overnight lemongrass pork. BEAN SPROUTS LEFT OUT (no-beans rule). Use rice vermicelli, not bean-thread noodles. AFTER DINNER: make Thursday's chimichurri (5 min).",
-   "image": "https://www.recipetineats.com/tachyon/2023/04/Vietnamese-noodles-lemongrass-pork-6.jpg",
-   "alt": "Vietnamese noodle bowl with sliced pork, rice vermicelli, pickled carrots, lettuce and herbs",
+   "active": "30 min",
+   "total": "55 min (25 min in the oven, hands-off)",
+   "warn": "Recipe doubled to 16 enchiladas in two 9x13 dishes, using all of Monday's plain chicken (more than the recipe's 20 oz, for protein). Chipotle cut to about a quarter of the recipe for the kids; hot sauce on the side. FLOUR tortillas only.",
+   "image": "https://www.skinnytaste.com/wp-content/uploads/2023/05/Chicken-Enchiladas-2-2.jpg",
+   "alt": "Baked chicken enchiladas topped with melted cheese, scallions and cilantro",
    "ingredients": [
     {
-     "group": "Bowls",
+     "group": "Enchilada sauce (recipe x2, mild)",
      "items": [
-      "Monday's 2 plain roasted tenderloins (about 1.5 lb cooked)",
-      "1 Tbsp oil",
-      "About 12 oz dried rice vermicelli (recipe's 7 oz, upsized for appetites)",
-      "2 romaine hearts, torn or shredded",
-      "1 hot house cucumber, halved and sliced on the diagonal",
-      "Monday's pickled carrots, drained",
-      "A big handful each of mint and cilantro",
-      "1/4 cup unsalted peanuts, chopped",
-      "Lime wedges",
-      "Optional: the second avocado, sliced",
-      "Sliced jalapeño or sriracha on the side"
+      "4 garlic cloves, minced",
+      "1 Tbsp chopped chipotle chiles in adobo (recipe x2 would be 2-4 Tbsp)",
+      "3 cups tomato sauce",
+      "1/2 tsp chipotle chile powder",
+      "1 tsp ground cumin",
+      "1 1/2 cups chicken broth",
+      "Salt and pepper"
      ]
     },
     {
-     "group": "Nuoc cham (as written)",
+     "group": "Filling (recipe x2)",
      "items": [
-      "4 1/2 Tbsp sugar",
-      "4 1/2 Tbsp fish sauce",
-      "3 Tbsp rice vinegar",
-      "3 Tbsp lime juice",
-      "1/2 cup water",
-      "5 garlic cloves, finely chopped",
-      "Chili left out of the sauce; serve it on the side"
+      "Monday's 2 lb plain chicken, shredded (about 24 oz cooked)",
+      "2 tsp olive oil",
+      "1 large yellow onion, diced (2 cups)",
+      "4 garlic cloves, minced",
+      "1/2 cup chopped cilantro",
+      "2 tsp ground cumin",
+      "1 tsp dried oregano",
+      "1 tsp chipotle chile powder (recipe x2 would be 2 tsp)",
+      "2/3 cup chicken broth",
+      "1 cup tomato sauce",
+      "Salt"
+     ]
+    },
+    {
+     "group": "Assembly",
+     "items": [
+      "16 whole wheat flour tortillas, 7-8 inch",
+      "2 cups shredded Mexican cheese blend",
+      "Cooking spray",
+      "Sliced scallions and cilantro for the top"
+     ]
+    },
+    {
+     "group": "To serve",
+     "items": [
+      "1 avocado, sliced",
+      "Greek yogurt (instead of sour cream)",
+      "Salad: 1 1/2 romaine hearts, 1 cucumber, 1 lb Campari tomatoes, 1/2 red onion, juice of 1 lemon, 2 Tbsp olive oil, salt",
+      "Hot sauce on the side"
      ]
     }
    ],
    "directions": [
-    "Stir the nuoc cham ingredients together until the sugar dissolves.",
-    "Soak the vermicelli in boiling water about 5 min (or per the packet). Drain, rinse under cold water, and drain well.",
-    "Tear the romaine, slice the cucumber, pick the herbs, chop the peanuts, and drain the pickles.",
-    "Slice the pork thin and toss it with 2 Tbsp of the nuoc cham. Sear in 1 Tbsp oil in a very hot skillet, 1-2 min per side, just until the edges char and it's warm.",
-    "Build the bowls: noodles, lettuce, pickles, cucumber, pork, herbs, peanuts and a lime wedge. Pour nuoc cham over generously at the table.",
-    "After dinner, make Thursday's chimichurri (see Thursday) so it rests overnight."
+    "Heat the oven to 400°F. Shred Monday's chicken with two forks.",
+    "Sauce: in a medium pot, sauté 4 garlic cloves in a little oil for 30 seconds. Add the chipotle in adobo, 1/2 tsp chipotle powder, 1 tsp cumin, 1 1/2 cups broth, 3 cups tomato sauce, salt and pepper. Bring to a boil, then simmer on low 5-10 min.",
+    "Filling: heat 2 tsp oil in a large skillet over medium. Soften the onion and 4 garlic cloves, about 3 min. Add the chicken, cilantro, 2 tsp cumin, oregano, 1 tsp chipotle powder, 1 cup tomato sauce, 2/3 cup broth and a good pinch of salt. Cook 4-5 min, then take it off the heat.",
+    "Spray two 9x13 baking dishes. Put about 1/3 cup of filling in each tortilla, roll it, and set it seam side down, 8 per dish.",
+    "Pour the sauce over both dishes and top each with 1 cup of cheese.",
+    "Cover with foil and bake on the middle rack 20-25 min, until hot through and the cheese has melted.",
+    "While they bake, chop the salad and dress it with lemon, olive oil and salt. Slice the avocado.",
+    "Top the enchiladas with scallions and cilantro. Serve with avocado, a spoonful of Greek yogurt and the salad."
    ],
-   "reuse": "Takes Monday's pork and pickles. Shares cilantro and limes with Tue, and cucumber and romaine with Thu. Makes Thursday's chimichurri tonight.",
-   "source": "https://www.recipetineats.com/vietnamese-pork-noodle-bowls/"
+   "reuse": "Takes Monday's plain chicken. Finishes the romaine, cucumber, Campari tomatoes, red onion and Greek yogurt from Mon, and the scallions and cilantro from Tue. Uses 1 of the 4 BOGO broth cartons; Thu uses the other 3.",
+   "source": "https://www.skinnytaste.com/chicken-enchiladas/"
   },
   {
    "day": "Thu",
-   "name": "Skirt Steak with Chimichurri, Crispy Gold Potatoes & Cucumber-Tomato Salad",
-   "protein": "beef",
-   "mealType": "Skillet + oven",
-   "blurb": "THE DEAL: Publix inside skirt steak, $11.99/lb, plus the 5-lb gold potato bag for $4.99 and BOGO Campari tomatoes. Hard-seared skirt steak sliced thin under a punchy garlic-parsley chimichurri, with crispy potatoes and a crunchy salad.",
+   "name": "Zuppa Toscana with Italian Sausage, Kale & Potatoes",
+   "protein": "pork",
+   "mealType": "Soup",
+   "blurb": "THE DEAL: Publix Italian pork sausage, mild, 16-oz bulk pack at $4.69, plus BOGO Progresso broth. Browned sausage, soft potatoes and a big pile of kale in a lightly creamy broth, finished with lemon. One pot, with crusty bread for dunking.",
    "serves": 4,
-   "active": "25 min",
-   "total": "1 hr (potatoes hands-off; chimichurri made Wed)",
-   "warn": "2.5 lb steak (recipe's 1.4 lb serves 4 small appetites). Chimichurri made 1.5x and should be made Wednesday night. Take the steak out of the fridge 30 min before cooking.",
-   "image": "https://www.recipetineats.com/tachyon/2016/08/Steak-with-Chimichurri-Sauce_1.jpg",
-   "alt": "Sliced seared steak topped with green chimichurri sauce",
+   "active": "35 min",
+   "total": "45 min",
+   "warn": "Recipe doubled, so use your biggest pot (6 qt or more). It makes about 8 bowls: seconds for Paul and lunch on Friday. The recipe calls for turkey sausage; this uses the deal pork sausage, so pour off the extra fat. The optional bacon is left out. Mild sausage, with pepper flakes on the side.",
+   "image": "https://www.wellplated.com/wp-content/uploads/2026/10/Best-Zuppa-Toscana-Olive-Garden-Copycat-Recipe.jpg",
+   "alt": "Bowl of zuppa toscana with sausage, kale and potatoes in a creamy broth",
    "ingredients": [
     {
-     "group": "Chimichurri (recipe x1.5; make Wed night)",
+     "group": "Soup (recipe x2)",
      "items": [
-      "1 bunch flat-leaf parsley (about 1 1/2 cups packed leaves)",
+      "1 Tbsp olive oil",
+      "2 lb mild Italian pork sausage, bulk",
+      "2 medium yellow onions, diced 1/4 inch",
       "6 garlic cloves, minced",
-      "6 Tbsp red wine vinegar",
-      "3/4 tsp salt, plus black pepper",
-      "3/4 cup extra-virgin olive oil",
-      "Red pepper flakes on the side (recipe's 0-2 tsp, left out for the kids)"
+      "1 tsp kosher salt, plus more to taste",
+      "1/2 tsp black pepper",
+      "12 cups chicken broth (3 cartons)",
+      "2 large russet potatoes (about 20 oz), peeled and cut in 1/4-inch cubes",
+      "2 bunches curly kale, stems removed, chopped (about 12 cups)",
+      "1 cup half-and-half",
+      "4 Tbsp lemon juice (about 2 lemons)"
      ]
     },
     {
-     "group": "Steak",
+     "group": "To serve",
      "items": [
-      "2.5 lb inside skirt steak, cut into 4-5 pieces to fit the pan",
-      "Salt and pepper",
-      "1-2 Tbsp vegetable or canola oil"
-     ]
-    },
-    {
-     "group": "Sides",
-     "items": [
-      "3 lb gold potatoes, halved or quartered",
-      "2 Tbsp olive oil, salt, pepper",
-      "1 romaine heart, 1 hot house cucumber, 1 lb Campari tomatoes, for the salad"
+      "Crusty bread, warmed",
+      "Red pepper flakes on the side"
      ]
     }
    ],
    "directions": [
-    "(Wed night) Chop the parsley fine with the garlic, by hand or pulsing in a food processor (not pureed). Stir in the vinegar, salt, pepper and olive oil. Cover and refrigerate. Rest at least 1 hour; overnight is better.",
-    "About 5:00, take the steak out of the fridge. Heat the oven to 425°F. Toss the potatoes with oil, salt and pepper and roast 35-40 min, flipping halfway, until crisp.",
-    "Chop the romaine, cucumber and tomatoes for the salad. Dress just before serving with 2-3 Tbsp chimichurri and a pinch of salt.",
-    "Heat a heavy skillet with the oil over high until it smokes. Season the steak generously with salt and pepper on both sides.",
-    "Cook in batches, about 2 min per side for medium-rare (125°F) or 2.5 min for medium (135°F), for steak about 3/4 inch thick.",
-    "Rest the steak 5-10 min under loose foil, then slice thinly AGAINST the grain.",
-    "Toss the hot potatoes with a spoonful of chimichurri. Serve the steak with the rest of the chimichurri, the potatoes and the salad. Pepper flakes go on the side."
+    "Heat the oil in your biggest pot over medium. Add the sausage and cook, breaking it up, until browned and crisp in spots, about 8 min for this amount. Lift it out with a slotted spoon onto a paper towel-lined plate. Pour off all but about 1 Tbsp of the fat.",
+    "Add the onions and cook, stirring, until soft and translucent, about 5 min. Add the garlic, salt and pepper and cook 1 min.",
+    "Add the broth and potatoes. Bring to a rapid simmer over high heat, then lower the heat, partly cover, and simmer 6-8 min, until the potatoes are fork-tender (longer if you cut them bigger than 1/4 inch).",
+    "Turn off the heat. Partly puree the soup with an immersion blender, or blend about 4 cups in a blender (lid vented, covered with a towel) and pour it back. This is what makes it creamy without much cream.",
+    "Bring back to a simmer. Add the sausage and kale and cook, stirring the kale under, until just wilted, 2-3 min.",
+    "Stir in the half-and-half and lemon juice. Taste and add salt and pepper. Serve with warm bread, with pepper flakes at the table."
    ],
-   "reuse": "Chimichurri doubles as the salad dressing and the potato toss. Shares cucumber and romaine with Wed, and Campari tomatoes with Tue.",
-   "source": "https://www.recipetineats.com/skirt-steak-with-chimichurri-sauce/"
+   "reuse": "Uses the last 3 cartons of BOGO broth (Wed used 1), the rest of the yellow onion bag, and the last 2 lemons. Leftovers reheat well for Friday lunch.",
+   "source": "https://www.wellplated.com/zuppa-toscana/"
   }
  ]
 }
