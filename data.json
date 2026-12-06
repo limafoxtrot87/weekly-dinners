@@ -1,142 +1,101 @@
 {
- "week": "Mon 11/30",
- "generated": "Nov 29, 2026",
+ "week": "Mon 12/7",
+ "generated": "Dec 6, 2026",
  "servings": 4,
  "store": "Publix",
  "pantryTitle": "Probably have (check before you leave)",
- "reuse": "Monday's $2.99/lb chicken does two nights. Cook all 5 lb on Monday: 3 lb as shawarma, and 2 lb baked plain, which becomes Wednesday's enchilada filling, so Wednesday needs no raw meat. Monday's triple pot of rice also covers Tuesday's stir-fry. The BOGO broth splits between Wednesday's enchilada sauce and Thursday's soup. Shared produce: romaine, cucumbers, Campari tomatoes and Greek yogurt (Mon + Wed), lemons (Mon + Wed + Thu), scallions and cilantro (Tue + Wed), yellow onions (Wed + Thu), garlic all week. Deals behind the menu: Publix chicken breasts $2.99/lb, Publix jumbo white shrimp BOGO, Publix Italian sausage $4.69/lb, Progresso broth BOGO.",
+ "reuse": "Monday's $1.99/lb chicken does two nights. Roast all three packs on Monday: the thighs, drumsticks and wings are Monday's Portuguese chicken, and the six breasts roast plain on a second pan and become Wednesday's Chinese chicken salad, so Wednesday has no cooking at all. Shared produce: lemons (Mon + Tue), red bell peppers and red onions (Mon + Thu), Campari tomatoes (Tue + Thu), scallions (Tue + Wed), cilantro (Wed + Thu), garlic all week. The Rice Select BOGO covers Tuesday's couscous and Thursday's rice. Deals behind the menu: Publix whole cut-up chicken $1.99/lb, fresh salmon fillets $11.99/lb, lean ground beef $6.89/lb (3-lb pack), Rice Select BOGO, red potatoes 5 lb $5.99, broccoli 2 for $6, Campari tomatoes 2 for $7, feta $4.49, tropical avocado BOGO.",
  "sections": [
   {
    "name": "Produce",
    "items": [
     {
-     "text": "1 pack romaine hearts, 3-ct",
-     "tags": [
-      "Mon",
-      "Wed"
-     ],
-     "flag": "Half Mon, half Wed"
+     "text": "1 bag Publix red potatoes, 5 lb",
+     "tags": ["Mon"],
+     "flag": "DEAL $5.99. Monday uses about 3 lb"
     },
     {
-     "text": "2 hot house cucumbers",
-     "tags": [
-      "Mon",
-      "Wed"
-     ],
-     "flag": "DEAL 2 for $4"
+     "text": "3 red onions",
+     "tags": ["Mon", "Thu"],
+     "flag": "2 large Mon, half of one Thu"
+    },
+    {
+     "text": "3 red bell peppers",
+     "tags": ["Mon", "Thu"],
+     "flag": "2 Mon, 1 Thu. The organic 2-ct bag is on DEAL at $4.99"
+    },
+    {
+     "text": "2 bunches broccoli",
+     "tags": ["Mon"],
+     "flag": "DEAL 2 for $6"
+    },
+    {
+     "text": "8 lemons (a 2-lb bag works)",
+     "tags": ["Mon", "Tue"],
+     "flag": "4 Mon, 4 Tue"
+    },
+    {
+     "text": "3 heads garlic",
+     "tags": ["Mon", "Tue", "Wed", "Thu"],
+     "flag": "About 24 cloves across the week; 12 of them Monday"
+    },
+    {
+     "text": "2 hot house (English) cucumbers",
+     "tags": ["Tue"],
+     "flag": "Organic hot house are on DEAL at $2.99 each"
     },
     {
      "text": "2 packs Campari tomatoes, 1 lb",
-     "tags": [
-      "Mon",
-      "Wed"
-     ],
-     "flag": "DEAL 2 for $7. 1 Mon, 1 Wed"
+     "tags": ["Tue", "Thu"],
+     "flag": "DEAL 2 for $7. 1 Tue, 1 Thu"
     },
     {
-     "text": "1 red onion",
-     "tags": [
-      "Mon",
-      "Wed"
-     ]
+     "text": "1 clamshell arugula, 5 oz",
+     "tags": ["Tue"]
     },
     {
-     "text": "5 lemons",
-     "tags": [
-      "Mon",
-      "Wed",
-      "Thu"
-     ],
-     "flag": "2 Mon, 1 Wed, 2 Thu"
+     "text": "1 pack fresh dill",
+     "tags": ["Tue"]
     },
     {
-     "text": "2 heads garlic",
-     "tags": [
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu"
-     ],
-     "flag": "About 20 cloves across the week"
+     "text": "2 bunches scallions",
+     "tags": ["Tue", "Wed"],
+     "flag": "A few Tue, the rest Wed"
     },
     {
-     "text": "1 bunch asparagus, about 1 lb",
-     "tags": [
-      "Tue"
-     ]
+     "text": "1 large napa (Chinese) cabbage, about 2 lb",
+     "tags": ["Wed"]
     },
     {
-     "text": "1 pack Publix tricolor peppers, 3-ct",
-     "tags": [
-      "Tue"
-     ],
-     "flag": "DEAL $3.99"
+     "text": "1 small red cabbage",
+     "tags": ["Wed"],
+     "flag": "Uses about half"
+    },
+    {
+     "text": "1 bag matchstick (shredded) carrots, 10 oz",
+     "tags": ["Wed"]
     },
     {
      "text": "1 small piece fresh ginger",
-     "tags": [
-      "Tue"
-     ]
-    },
-    {
-     "text": "1 bunch scallions",
-     "tags": [
-      "Tue",
-      "Wed"
-     ]
+     "tags": ["Wed"]
     },
     {
      "text": "1 bunch cilantro",
-     "tags": [
-      "Tue",
-      "Wed"
-     ]
+     "tags": ["Wed", "Thu"]
     },
     {
      "text": "1 tropical (Florida) avocado",
-     "tags": [
-      "Wed"
-     ],
-     "flag": "DEAL 2 for $5. Keep it whole until Wed"
+     "tags": ["Thu"],
+     "flag": "BOGO FREE. One is enough for Thu; keep it whole until then"
     },
     {
-     "text": "1 bag Publix yellow onions, 3 lb",
-     "tags": [
-      "Wed",
-      "Thu"
-     ],
-     "flag": "DEAL $3.99. 1 large Wed, 2 Thu"
+     "text": "2 limes",
+     "tags": ["Thu"]
     },
     {
-     "text": "2 bunches curly kale (or 2 bags chopped kale, 12 oz)",
-     "tags": [
-      "Thu"
-     ]
-    },
-    {
-     "text": "2 large russet potatoes, about 20 oz",
-     "tags": [
-      "Thu"
-     ],
-     "flag": "Or the 5-lb bag, DEAL $3.99"
-    }
-   ]
-  },
-  {
-   "name": "Bakery",
-   "items": [
-    {
-     "text": "2 packs pita bread (8 pitas)",
-     "tags": [
-      "Mon"
-     ]
-    },
-    {
-     "text": "1 crusty Italian or sourdough loaf",
-     "tags": [
-      "Thu"
-     ],
-     "flag": "Freeze it until Thu, or pick it up fresh midweek"
+     "text": "1 large yellow onion",
+     "tags": ["Thu"],
+     "flag": "Skip if last week's 3-lb bag still has one"
     }
    ]
   },
@@ -144,26 +103,19 @@
    "name": "Meat & Seafood",
    "items": [
     {
-     "text": "5 lb Publix boneless skinless chicken breasts (the 4-lb+ family pack)",
-     "tags": [
-      "Mon",
-      "Wed"
-     ],
-     "flag": "DEAL $2.99/lb. 3 lb Mon, 2 lb cooked Mon for Wed"
+     "text": "3 packs Publix whole cut-up chicken, 8-piece (about 11 lb total)",
+     "tags": ["Mon", "Wed"],
+     "flag": "DEAL $1.99/lb. Dark meat and wings Mon; the 6 breasts are cooked Mon for Wed"
     },
     {
-     "text": "2 bags Publix peeled & deveined white shrimp, jumbo, 24 oz frozen",
-     "tags": [
-      "Tue"
-     ],
-     "flag": "BOGO FREE. Cook 2 lb Tue; the last 1 lb stays frozen"
+     "text": "2 1/2 lb fresh salmon fillets",
+     "tags": ["Tue"],
+     "flag": "DEAL $11.99/lb. One big piece or 4-5 fillets, either works. Cook by Tuesday"
     },
     {
-     "text": "2 packs Publix Italian pork sausage, MILD, bulk 16 oz",
-     "tags": [
-      "Thu"
-     ],
-     "flag": "DEAL $4.69 each"
+     "text": "3 lb lean ground beef, 7% fat (the 3-lb+ pack)",
+     "tags": ["Thu"],
+     "flag": "DEAL $6.89/lb in the 3-lb pack"
     }
    ]
   },
@@ -171,25 +123,9 @@
    "name": "Dairy & Eggs",
    "items": [
     {
-     "text": "1 tub Cabot plain Greek yogurt, 32 oz",
-     "tags": [
-      "Mon",
-      "Wed"
-     ],
-     "flag": "BOGO FREE. You need one; the second tub is free if you want it"
-    },
-    {
-     "text": "1 bag shredded Mexican cheese blend, 8 oz",
-     "tags": [
-      "Wed"
-     ]
-    },
-    {
-     "text": "1 pint half-and-half",
-     "tags": [
-      "Thu"
-     ],
-     "flag": "Soup uses 1 cup"
+     "text": "1 pack Greek Isle feta, 7 oz",
+     "tags": ["Tue"],
+     "flag": "DEAL $4.49"
     }
    ]
   },
@@ -197,337 +133,299 @@
    "name": "Center Aisles",
    "items": [
     {
-     "text": "2 packs whole wheat FLOUR tortillas, 7-8 inch (16 total)",
-     "tags": [
-      "Wed"
-     ],
-     "flag": "FLOUR, not corn"
+     "text": "1 Rice Select pearl (Israeli) couscous",
+     "tags": ["Tue"],
+     "flag": "BOGO FREE with the Rice Select rice below"
     },
     {
-     "text": "2 cans tomato sauce, 15 oz + 1 can, 8 oz",
-     "tags": [
-      "Wed"
-     ]
+     "text": "1 Rice Select jasmine or Texmati rice",
+     "tags": ["Thu"],
+     "flag": "BOGO FREE: this is the free one"
     },
     {
-     "text": "1 small can chipotle chiles in adobo",
-     "tags": [
-      "Wed"
-     ]
+     "text": "1 can crunchy chow mein noodles (La Choy), 5 oz",
+     "tags": ["Wed"],
+     "flag": "Asian aisle. Wheat noodles; glance at the label"
     },
     {
-     "text": "4 cartons Progresso chicken broth, 32 oz",
-     "tags": [
-      "Wed",
-      "Thu"
-     ],
-     "flag": "BOGO FREE (pay for 2). 1 Wed, 3 Thu"
+     "text": "1 jar pimiento-stuffed green olives (or alcaparrado)",
+     "tags": ["Thu"],
+     "flag": "You need 1/4 cup olives plus the brine"
     },
     {
-     "text": "1 jar ground cardamom",
-     "tags": [
-      "Mon"
-     ],
-     "flag": "Skip if you have it"
+     "text": "1 can tomato sauce, 8 oz",
+     "tags": ["Thu"],
+     "flag": "Hunt's 15 oz is BOGO; use half a can if you buy those"
     }
    ]
   }
  ],
  "pantry": [
   {
-   "text": "Olive oil, kosher salt, black pepper",
-   "tags": [
-    "all"
-   ]
+   "text": "Olive oil (about 1 cup this week; Pompeian 16 oz is BOGO if you're low), kosher salt, black pepper",
+   "tags": ["all"]
   },
   {
-   "text": "Jasmine or long-grain rice, 3 cups",
-   "tags": [
-    "Mon",
-    "Tue"
-   ]
+   "text": "Paprika (3 Tbsp), garlic powder, dried oregano (3 Tbsp), ground coriander, brown sugar",
+   "tags": ["Mon"]
   },
   {
-   "text": "Ground cumin (about 3 Tbsp total)",
-   "tags": [
-    "Mon",
-    "Wed"
-   ]
+   "text": "Dijon mustard, smoked paprika",
+   "tags": ["Tue"]
   },
   {
-   "text": "Ground coriander, smoked paprika, cayenne",
-   "tags": [
-    "Mon"
-   ]
+   "text": "Soy sauce (6 Tbsp), rice vinegar (9 Tbsp), toasted sesame oil, vegetable oil, sugar, sesame seeds",
+   "tags": ["Wed"]
   },
   {
-   "text": "Soy sauce (6 Tbsp), rice vinegar, brown sugar, cornstarch, sesame or vegetable oil, sesame seeds",
-   "tags": [
-    "Tue"
-   ]
+   "text": "Ground cumin, dried bay leaves",
+   "tags": ["Thu"]
   },
   {
-   "text": "Dried oregano, chipotle chile powder, cooking spray, foil",
-   "tags": [
-    "Wed"
-   ]
+   "text": "Foil, cooking spray",
+   "tags": ["Mon", "Tue"]
   },
   {
-   "text": "Sriracha or hot sauce, red pepper flakes (heat on the side)",
-   "tags": [
-    "Mon",
-    "Tue",
-    "Wed",
-    "Thu"
-   ]
+   "text": "Hot sauce or sriracha (heat on the side)",
+   "tags": ["Mon", "Wed", "Thu"]
   }
  ],
  "dinners": [
   {
    "day": "Mon",
-   "name": "Chicken Shawarma Wraps with Lemon-Garlic Yogurt, Rice & Cucumber-Tomato Salad",
+   "name": "Portuguese Roast Chicken & Potatoes with Lemony Broccoli",
    "protein": "chicken",
-   "mealType": "Skillet + oven",
-   "blurb": "THE DEAL: Publix boneless skinless chicken breasts, $2.99/lb in the 4-lb+ pack, the cheapest protein in this week's ad. Thin chicken steaks in a cumin, coriander, cardamom and smoked paprika marinade, seared hard and piled into warm pita with garlicky yogurt and a crunchy salad.",
+   "mealType": "Roasting pan",
+   "blurb": "THE DEAL: Publix whole cut-up chicken, 8-piece, $1.99/lb, the cheapest protein in this week's ad, plus the 5-lb bag of red potatoes at $5.99 and broccoli 2 for $6. Paprika-and-oregano chicken thighs and drumsticks roasted on top of sliced potatoes, red onion and peppers, which soak up the lemon-garlic pan juices.",
    "serves": 4,
-   "active": "45 min (10 of it Sunday night)",
-   "total": "45 min + at least 3 hr marinating",
-   "warn": "START SUNDAY NIGHT (or Monday morning): the chicken needs at least 3 hours in the marinade. COOK ONCE, EAT TWICE: bake the 2 lb of plain chicken for Wednesday's enchiladas tonight, and cook 3 cups of rice so half covers Tuesday. TONIGHT: move one bag of shrimp plus a third of the second bag to the fridge to thaw.",
-   "image": "https://www.recipetineats.com/tachyon/2017/01/Chicken-Shawarma-Wrap_3.jpg",
-   "alt": "Chicken shawarma wrap in flatbread with lettuce, tomato and yogurt sauce",
+   "active": "30 min",
+   "total": "1 hr 25 min (65 min of it in the oven, hands-off)",
+   "warn": "START BY 4:35 for a 6:00 dinner. COOK ONCE, EAT TWICE: all 6 chicken breasts roast plain on a second pan tonight and become Wednesday's salad. Recipe is written for thighs only; drumsticks and wings are done the same way. No cayenne in the rub; hot sauce on the side.",
+   "image": "https://www.recipetineats.com/tachyon/2026/08/Portuguese-chicken-and-potatoes-2.jpg",
+   "alt": "Roasting pan of paprika-rubbed chicken thighs on sliced potatoes with red peppers and red onion",
    "ingredients": [
     {
-     "group": "Shawarma chicken (recipe x1.5, breast instead of thigh)",
+     "group": "Potato vegetable bake (recipe x2)",
      "items": [
-      "3 lb chicken breasts, each cut in half horizontally into thin steaks no thicker than 1/2 inch",
-      "2 garlic cloves, minced",
-      "1 1/2 Tbsp ground coriander",
-      "1 1/2 Tbsp ground cumin",
-      "1 1/2 Tbsp ground cardamom",
-      "1/2 tsp cayenne (the recipe's mild option; hot sauce on the side)",
-      "1 Tbsp smoked paprika",
-      "1 Tbsp salt, plus black pepper",
-      "3 Tbsp lemon juice (1 lemon)",
-      "4 1/2 Tbsp olive oil, plus 1-2 Tbsp for the pan"
+      "About 3 lb red potatoes, skin on, cut in 1/4-inch slices",
+      "2 large red onions, cut in wedges",
+      "2 red bell peppers, cut in 1 1/2-inch squares",
+      "12 garlic cloves, crushed or minced",
+      "4 tsp dried oregano",
+      "2 tsp kosher salt",
+      "1/2 tsp black pepper",
+      "5 Tbsp olive oil",
+      "6 Tbsp lemon juice (2 lemons)"
+     ]
+    },
+    {
+     "group": "Portuguese chicken (seasoning x2.5)",
+     "items": [
+      "6 thighs, 6 drumsticks and 6 wings from the 3 packs (bone in, skin on)",
+      "3 Tbsp paprika (sweet or smoked)",
+      "4 tsp garlic powder",
+      "4 tsp dried oregano",
+      "1 1/4 tsp ground coriander",
+      "2 1/2 Tbsp brown sugar",
+      "2 tsp kosher salt",
+      "1/4 cup olive oil",
+      "1/4 cup lemon juice (1 1/2 lemons)"
      ]
     },
     {
      "group": "Wednesday's chicken (cook tonight, keep plain)",
      "items": [
-      "2 lb chicken breasts, left whole",
-      "1 Tbsp olive oil, 1 tsp salt, 1 tsp ground cumin, black pepper"
+      "6 bone-in chicken breast halves from the 3 packs",
+      "1 Tbsp olive oil, 1 1/2 tsp kosher salt, black pepper"
      ]
     },
     {
-     "group": "Lemon-garlic yogurt (our own; the recipe links out to its sauce)",
+     "group": "Lemony broccoli (our side)",
      "items": [
-      "1 1/2 cups plain Greek yogurt",
-      "1 garlic clove, grated",
-      "1 tsp ground cumin",
-      "Juice of 1/2 lemon, salt and pepper"
-     ]
-    },
-    {
-     "group": "To serve",
-     "items": [
-      "8 pitas, warmed",
-      "3 cups jasmine or long-grain rice (dry): half tonight, half for Tuesday",
-      "1 1/2 romaine hearts, shredded",
-      "1 lb Campari tomatoes, cut in wedges",
-      "1 hot house cucumber, sliced",
-      "1/2 red onion, sliced very thin",
-      "Juice of 1/2 lemon + 1 Tbsp olive oil for the salad",
+      "2 bunches broccoli, cut in florets",
+      "1 Tbsp olive oil, juice of 1/2 lemon, salt",
       "Hot sauce on the side"
      ]
     }
    ],
    "directions": [
-    "(Sunday night or Monday morning) Mix the garlic, coriander, cumin, cardamom, cayenne, smoked paprika, salt, pepper, lemon juice and 4 1/2 Tbsp oil in a large zip bag. Add the 3 lb of thin chicken steaks, massage to coat, and refrigerate at least 3 hours, up to 24.",
-    "About 5:15, heat the oven to 425°F and start the 3 cups of rice.",
-    "Rub the 2 lb of whole plain breasts with 1 Tbsp oil, 1 tsp salt, 1 tsp cumin and pepper. Bake on a foil-lined sheet pan 18-22 min, until 165°F in the thickest part. These are Wednesday's.",
-    "Stir the yogurt sauce together and refrigerate. Toss the romaine, tomatoes, cucumber and red onion with lemon juice, 1 Tbsp oil and a pinch of salt.",
-    "Heat 1 Tbsp oil in your largest skillet over HIGH heat. Cook the marinated chicken in batches, without crowding, about 2 min per side until charred at the edges and cooked through. Rest under loose foil 5 min, then slice.",
-    "Warm the pitas in the oven for 2 min, wrapped in foil.",
-    "Serve: smear a pita with yogurt sauce, add salad and chicken, and roll it up. Rice on the side. Hot sauce for whoever wants it.",
-    "Before bed: cool the plain chicken and refrigerate it whole. Refrigerate half the rice (about 4-5 cups) for Tuesday. Move 2 lb of shrimp (one bag plus a third of the second) to the fridge to thaw."
+    "Heat the oven to 390°F with racks in the upper and lower thirds.",
+    "Put all the potato vegetable bake ingredients in your largest roasting pan (or split them between two 9x13 dishes). Toss well, separating the potato slices. Bake 25 min.",
+    "While that bakes, mix the paprika, garlic powder, oregano, coriander, brown sugar, salt, 1/4 cup oil and 1/4 cup lemon juice in a big bowl. Add the thighs, drumsticks and wings and turn to coat.",
+    "Line a sheet pan with foil. Rub the 6 breasts with 1 Tbsp oil, 1 1/2 tsp salt and pepper and set them skin side up on the pan. These stay plain for Wednesday. Tuck the seasoned wings in around them.",
+    "When the 25 min is up, set the thighs and drumsticks skin side up on top of the potatoes. Put the sheet pan of breasts and wings on the other rack.",
+    "Bake 40 min, until the thighs are deep golden and cooked through and the breasts read 165°F in the thickest part. Check the breasts at 35 min; big ones can take 45-50. If the potatoes are still firm when the chicken is done, lift the chicken off, cover it loosely with foil, and give the potatoes 5-10 more min.",
+    "In the last 10 min, steam the broccoli 4-5 min until bright and crisp-tender. Toss with olive oil, lemon juice and salt.",
+    "Serve the chicken and vegetables with the lemony pan juices spooned over, broccoli alongside, hot sauce for whoever wants it.",
+    "Before bed: when the breasts are cool, pull the meat off the bones, discard the skin, shred it and refrigerate (you should have 6-7 cups). That's Wednesday's dinner done."
    ],
-   "reuse": "Makes Wednesday's enchilada chicken (2 lb plain) and Tuesday's rice. Shares romaine, cucumber, Campari tomatoes, red onion and Greek yogurt with Wed, and lemons with Wed and Thu.",
-   "source": "https://www.recipetineats.com/chicken-sharwama-middle-eastern/"
+   "reuse": "Cooks Wednesday's chicken (6 plain breasts). Shares lemons with Tue, red peppers and red onions with Thu, garlic with every night.",
+   "source": "https://www.recipetineats.com/one-pan-portuguese-chicken-and-potato-bake/"
   },
   {
    "day": "Tue",
-   "name": "Shrimp Stir Fry with Asparagus & Peppers over Rice",
-   "protein": "shrimp",
-   "mealType": "Stir-fry",
-   "blurb": "THE DEAL: Publix peeled & deveined white shrimp, jumbo, 24-oz bag, buy one get one free, plus the tricolor pepper 3-pack at $3.99. Shrimp seared in a hot pan with asparagus and peppers in a glossy soy, ginger and rice vinegar sauce. Fastest night of the week because the rice is already cooked.",
+   "name": "Lemon-Garlic Baked Salmon with Pearl Couscous, Cucumber, Tomato & Feta Salad",
+   "protein": "salmon",
+   "mealType": "Foil packet + salad",
+   "blurb": "THE DEAL: fresh salmon fillets, $11.99/lb, plus Rice Select pearl couscous BOGO, Campari tomatoes 2 for $7 and Greek Isle feta at $4.49. Salmon steamed in a foil packet with lemon, garlic and dill, then broiled for 3 minutes to brown the top, next to a lemony couscous salad with cucumber, tomatoes, arugula and feta.",
    "serves": 4,
-   "active": "20 min",
-   "total": "20 min",
-   "warn": "Recipe scaled 1.6x to 2 lb shrimp so Paul gets about 8 oz. Cook the shrimp in 2 batches so they sear instead of steaming. Sriracha is left out of the sauce and goes on the table. The sauce is thickened with cornstarch (a starch, treated the same as in earlier weeks; no corn kernels anywhere).",
-   "image": "https://www.skinnytaste.com/wp-content/uploads/2024/02/Shrimp-StirFry-15-1.jpg",
-   "alt": "Shrimp stir fry with asparagus and red bell pepper in a skillet",
+   "active": "25 min",
+   "total": "40 min",
+   "warn": "Two verified Well Plated recipes: the salmon (linked below, scaled to 2 1/2 lb so Paul gets about 10 oz) and the couscous salad (wellplated.com/israeli-couscous-salad, doubled). Dill replaces the salmon's rosemary and the salad's mint, so there is one herb to buy. Don't overcook: start checking the salmon at 15 min.",
+   "image": "https://www.wellplated.com/wp-content/uploads/2023/01/salmon-in-the-oven.jpg",
+   "alt": "Side of baked salmon in a foil packet topped with lemon slices, herbs and garlic",
    "ingredients": [
     {
-     "group": "Sauce (recipe x1.6)",
+     "group": "Baked salmon (recipe x1.25)",
      "items": [
-      "3 Tbsp water",
-      "1 1/2 Tbsp cornstarch",
-      "6 Tbsp low-sodium soy sauce",
-      "3 Tbsp rice vinegar",
-      "1 1/2 Tbsp brown sugar",
-      "1 Tbsp minced fresh ginger + 3 garlic cloves, minced",
-      "Sriracha on the side (recipe's optional 2 tsp, left out for the kids)"
+      "2 1/2 lb salmon, skin on or off",
+      "6 sprigs fresh dill, plus chopped dill to finish",
+      "2 lemons: 1 sliced thin, 1 juiced",
+      "2 1/2 Tbsp olive oil",
+      "1 1/4 tsp kosher salt",
+      "1/4 tsp black pepper",
+      "5 garlic cloves, roughly chopped",
+      "2 scallions, sliced, to finish",
+      "Cooking spray"
      ]
     },
     {
-     "group": "Stir fry",
+     "group": "Couscous salad (recipe x2)",
      "items": [
-      "2 lb jumbo shrimp, peeled, thawed and patted very dry",
-      "2 Tbsp sesame or vegetable oil, divided",
-      "1 lb asparagus, woody ends snapped off, cut in 1-inch pieces",
-      "3 bell peppers (the tricolor pack), cut in 1-inch pieces"
-     ]
-    },
-    {
-     "group": "To serve",
-     "items": [
-      "Monday's rice, about 4-5 cups, reheated",
-      "3 scallions, sliced, and a handful of cilantro (our addition)",
-      "1 tsp toasted sesame seeds"
+      "2 cups pearl (Israeli) couscous",
+      "2 1/2 cups water",
+      "Zest of 2 lemons + 6 Tbsp lemon juice (2 lemons)",
+      "6 Tbsp olive oil",
+      "4 tsp Dijon mustard",
+      "2 tsp smoked paprika",
+      "2 tsp kosher salt",
+      "1/2 tsp black pepper",
+      "4 cups arugula (most of the clamshell)",
+      "2 hot house cucumbers, sliced and quartered",
+      "1 lb Campari tomatoes, quartered",
+      "1 cup crumbled feta (the 7-oz pack)",
+      "1/2 cup chopped fresh dill (in place of mint)"
      ]
     }
    ],
    "directions": [
-    "Whisk the water and cornstarch until smooth, then stir in the soy sauce, rice vinegar, brown sugar, ginger and garlic.",
-    "Reheat Monday's rice: microwave it covered with a splash of water, 3-4 min, stirring once.",
-    "Heat 1 Tbsp oil in your largest skillet or wok over high heat until nearly smoking. Add half the shrimp in one layer and cook about 2 min, stirring once or twice, until mostly pink. Move to a plate. Repeat with the remaining oil and shrimp, and move those to the plate too.",
-    "Add the asparagus and peppers to the hot pan and stir-fry 2-3 min, until bright and crisp-tender (the recipe's 1 min is for a single batch; this is a bigger pile).",
-    "Return all the shrimp to the pan. Stir the sauce again, pour it in, and cook 30-60 seconds, until glossy and starting to thicken.",
-    "Serve over rice with scallions, cilantro and sesame seeds. Sriracha at the table."
+    "Take the salmon out of the fridge. Heat the oven to 375°F. Bring 2 1/2 cups water to a boil in a medium saucepan, add the couscous, return to a boil, then cover and simmer on low until the water is absorbed, about 20 min (check the package; regular pearl couscous can be done in 10-12). Fluff with a fork.",
+    "Line a rimmed sheet pan with a large piece of foil and coat it with cooking spray. Lay 3 dill sprigs and half the lemon slices down the middle and set the salmon on top.",
+    "Drizzle the salmon with 2 1/2 Tbsp oil, sprinkle with the salt and pepper and rub to coat. Scatter the garlic over, top with the remaining dill sprigs and lemon slices, and pour over the juice of the second lemon.",
+    "Fold the foil up and over to seal it into a packet, leaving a little air space inside. Bake 15-20 min, until almost cooked through at the thickest part (thin fillets cook faster; check at 12-15).",
+    "While it bakes, whisk the lemon zest, lemon juice, 6 Tbsp oil, Dijon, smoked paprika, salt and pepper in a large bowl. Add the warm couscous, toss, and put it in the fridge 5-10 min to cool.",
+    "Open the foil carefully (steam). Switch the oven to broil and broil the uncovered salmon 3 min, until the top and the garlic are lightly golden. Watch it.",
+    "Add the arugula, cucumbers, tomatoes, feta and chopped dill to the couscous and toss.",
+    "Cut the salmon into portions, top with chopped dill and scallions, and serve with the salad and lemon wedges."
    ],
-   "reuse": "Eats Monday's rice. Shares scallions and cilantro with Wed. The leftover 1 lb of shrimp stays in the freezer.",
-   "source": "https://www.skinnytaste.com/shrimp-stir-fry/"
+   "reuse": "Shares lemons with Mon, Campari tomatoes with Thu, scallions with Wed. The second Rice Select item (rice) is Thursday's.",
+   "source": "https://www.wellplated.com/baked-salmon-in-foil/"
   },
   {
    "day": "Wed",
-   "name": "Chicken Enchiladas with Avocado & Romaine Salad",
+   "name": "Chinese Chicken Salad with Sesame-Ginger Dressing & Crunchy Noodles",
    "protein": "chicken (Monday's)",
-   "mealType": "Baked",
-   "blurb": "THE DEAL: no new protein. It uses the second 2 lb of Monday's $2.99/lb chicken, plus BOGO Progresso broth and BOGO Cabot Greek yogurt. Shredded chicken in a smoky tomato-chipotle sauce, rolled in whole wheat flour tortillas and baked under melted cheese, with avocado, yogurt and a crisp lemony salad.",
+   "mealType": "Big salad, no cooking",
+   "blurb": "THE DEAL: no new protein. It uses the six breasts from Monday's $1.99/lb chicken. Shredded chicken, napa and red cabbage, carrots and scallions in a soy, rice vinegar, sesame and ginger dressing, with crunchy noodles on top. Fastest night of the week: nothing gets cooked.",
    "serves": 4,
-   "active": "30 min",
-   "total": "55 min (25 min in the oven, hands-off)",
-   "warn": "Recipe doubled to 16 enchiladas in two 9x13 dishes, using all of Monday's plain chicken (more than the recipe's 20 oz, for protein). Chipotle cut to about a quarter of the recipe for the kids; hot sauce on the side. FLOUR tortillas only.",
-   "image": "https://www.skinnytaste.com/wp-content/uploads/2023/05/Chicken-Enchiladas-2-2.jpg",
-   "alt": "Baked chicken enchiladas topped with melted cheese, scallions and cilantro",
+   "active": "20 min",
+   "total": "20 min",
+   "warn": "Recipe tripled (it serves 2-3 as written) with 6 cups of chicken, so it eats like dinner. Dress it right before serving and put the noodles on last so they stay crunchy. Keep some dressing back for anyone who wants theirs plain. Sriracha on the side.",
+   "image": "https://www.recipetineats.com/tachyon/2015/06/Chinese-Chicken-Salad_0a.jpg",
+   "alt": "Two bowls of Chinese chicken salad with shredded cabbage, carrot, chicken and crunchy noodles",
    "ingredients": [
     {
-     "group": "Enchilada sauce (recipe x2, mild)",
+     "group": "Dressing (recipe x3)",
      "items": [
-      "4 garlic cloves, minced",
-      "1 Tbsp chopped chipotle chiles in adobo (recipe x2 would be 2-4 Tbsp)",
-      "3 cups tomato sauce",
-      "1/2 tsp chipotle chile powder",
-      "1 tsp ground cumin",
-      "1 1/2 cups chicken broth",
-      "Salt and pepper"
+      "6 Tbsp soy sauce (regular or light)",
+      "9 Tbsp rice vinegar (1/2 cup + 1 Tbsp)",
+      "3 Tbsp toasted sesame oil",
+      "6 Tbsp vegetable oil",
+      "1 Tbsp sugar",
+      "1 1/2 Tbsp grated fresh ginger",
+      "3 garlic cloves, minced",
+      "1 1/2 tsp black pepper"
      ]
     },
     {
-     "group": "Filling (recipe x2)",
+     "group": "Salad (recipe x3)",
      "items": [
-      "Monday's 2 lb plain chicken, shredded (about 24 oz cooked)",
-      "2 tsp olive oil",
-      "1 large yellow onion, diced (2 cups)",
+      "12 cups finely shredded napa cabbage (1 large head)",
+      "4 1/2 cups finely shredded red cabbage (about half a small head)",
+      "3 cups matchstick carrots (the 10-oz bag)",
+      "6 cups shredded chicken (Monday's breasts)",
+      "1 1/2 cups scallions, sliced thin on the diagonal (about 1 1/2 bunches)",
+      "1 cup chopped cilantro (our addition)",
+      "2-3 cups crunchy chow mein noodles (the 5-oz can)",
+      "1-2 Tbsp sesame seeds"
+     ]
+    }
+   ],
+   "directions": [
+    "Shake all the dressing ingredients in a jar. Let it sit 10 min while you chop.",
+    "Shred the napa and red cabbage as finely as you can. Slice the scallions and chop the cilantro.",
+    "In your biggest bowl, combine the cabbages, carrots, chicken, scallions, cilantro and half the crunchy noodles.",
+    "Pour over most of the dressing and toss well. Taste, and add the rest if it needs it.",
+    "Divide between bowls and top with the remaining noodles and the sesame seeds. Serve right away, with sriracha at the table."
+   ],
+   "reuse": "Eats Monday's plain chicken. Uses the rest of Tuesday's scallions and shares the cilantro with Thu.",
+   "source": "https://www.recipetineats.com/chinese-chicken-salad/"
+  },
+  {
+   "day": "Thu",
+   "name": "Cuban Picadillo with Rice, Avocado & Tomato-Lime Salad",
+   "protein": "beef",
+   "mealType": "Skillet",
+   "blurb": "THE DEAL: lean ground beef, 7% fat, $6.89/lb in the 3-lb pack, plus Rice Select rice BOGO, tropical avocado BOGO and Campari tomatoes 2 for $7. Ground beef simmered with onion, red pepper, tomato, cumin, bay and briny green olives, spooned over rice with avocado and a quick tomato-lime salad.",
+   "serves": 4,
+   "active": "25 min",
+   "total": "45 min (20 min simmering, hands-off)",
+   "warn": "Recipe doubled to 3 lb of beef, so use your widest, deepest skillet or a Dutch oven. It makes about 8 servings: seconds for Paul and lunch on Friday. The olive brine is what makes it; don't skip it. Not spicy as written; hot sauce on the side. Served with rice, avocado and salad only.",
+   "image": "https://www.skinnytaste.com/wp-content/uploads/2017/01/Instant-Pot-Picadillo-2.jpg",
+   "alt": "Plate of Cuban picadillo with green olives next to rice and a wedge of avocado",
+   "ingredients": [
+    {
+     "group": "Picadillo (recipe x2)",
+     "items": [
+      "3 lb 93% lean ground beef",
+      "1 large yellow onion, chopped",
       "4 garlic cloves, minced",
-      "1/2 cup chopped cilantro",
+      "2 Campari tomatoes, chopped",
+      "1 red bell pepper, finely chopped",
+      "1/4 cup chopped cilantro",
+      "8 oz tomato sauce",
+      "1/2 cup water",
       "2 tsp ground cumin",
-      "1 tsp dried oregano",
-      "1 tsp chipotle chile powder (recipe x2 would be 2 tsp)",
-      "2/3 cup chicken broth",
-      "1 cup tomato sauce",
-      "Salt"
+      "2-3 dried bay leaves",
+      "1/4 cup pitted green olives, halved",
+      "1/4 cup olive brine, plus more to taste",
+      "Kosher salt and black pepper"
      ]
     },
     {
-     "group": "Assembly",
+     "group": "To serve (our sides)",
      "items": [
-      "16 whole wheat flour tortillas, 7-8 inch",
-      "2 cups shredded Mexican cheese blend",
-      "Cooking spray",
-      "Sliced scallions and cilantro for the top"
-     ]
-    },
-    {
-     "group": "To serve",
-     "items": [
-      "1 avocado, sliced",
-      "Greek yogurt (instead of sour cream)",
-      "Salad: 1 1/2 romaine hearts, 1 cucumber, 1 lb Campari tomatoes, 1/2 red onion, juice of 1 lemon, 2 Tbsp olive oil, salt",
+      "2 cups rice (dry), cooked per the package",
+      "1 tropical avocado, sliced",
+      "The rest of the Campari pack, cut in wedges",
+      "1/2 red onion, sliced very thin",
+      "Juice of 2 limes, 1 Tbsp olive oil, salt",
+      "A handful of cilantro",
       "Hot sauce on the side"
      ]
     }
    ],
    "directions": [
-    "Heat the oven to 400°F. Shred Monday's chicken with two forks.",
-    "Sauce: in a medium pot, sauté 4 garlic cloves in a little oil for 30 seconds. Add the chipotle in adobo, 1/2 tsp chipotle powder, 1 tsp cumin, 1 1/2 cups broth, 3 cups tomato sauce, salt and pepper. Bring to a boil, then simmer on low 5-10 min.",
-    "Filling: heat 2 tsp oil in a large skillet over medium. Soften the onion and 4 garlic cloves, about 3 min. Add the chicken, cilantro, 2 tsp cumin, oregano, 1 tsp chipotle powder, 1 cup tomato sauce, 2/3 cup broth and a good pinch of salt. Cook 4-5 min, then take it off the heat.",
-    "Spray two 9x13 baking dishes. Put about 1/3 cup of filling in each tortilla, roll it, and set it seam side down, 8 per dish.",
-    "Pour the sauce over both dishes and top each with 1 cup of cheese.",
-    "Cover with foil and bake on the middle rack 20-25 min, until hot through and the cheese has melted.",
-    "While they bake, chop the salad and dress it with lemon, olive oil and salt. Slice the avocado.",
-    "Top the enchiladas with scallions and cilantro. Serve with avocado, a spoonful of Greek yogurt and the salad."
+    "Start the rice.",
+    "Brown the beef over high heat in your largest deep skillet or Dutch oven, seasoning with salt and pepper and breaking it into small pieces. With 3 lb, do it in two batches so it browns instead of steaming. When no pink remains, drain off all the liquid.",
+    "While the meat cooks, chop the onion, garlic, red pepper, 2 tomatoes and cilantro.",
+    "Add the vegetables to the meat and cook over low heat until soft, about 5 min. Add the olives, 1/4 cup brine, cumin, bay leaves and more salt if it needs it.",
+    "Stir in the tomato sauce and 1/2 cup water. Cover and simmer on low about 20 min.",
+    "While it simmers, toss the tomato wedges and red onion with the juice of 1 lime, 1 Tbsp oil, salt and cilantro. Slice the avocado and squeeze the other lime over it.",
+    "Fish out the bay leaves. Serve the picadillo over rice with the avocado and tomato salad. Hot sauce at the table."
    ],
-   "reuse": "Takes Monday's plain chicken. Finishes the romaine, cucumber, Campari tomatoes, red onion and Greek yogurt from Mon, and the scallions and cilantro from Tue. Uses 1 of the 4 BOGO broth cartons; Thu uses the other 3.",
-   "source": "https://www.skinnytaste.com/chicken-enchiladas/"
-  },
-  {
-   "day": "Thu",
-   "name": "Zuppa Toscana with Italian Sausage, Kale & Potatoes",
-   "protein": "pork",
-   "mealType": "Soup",
-   "blurb": "THE DEAL: Publix Italian pork sausage, mild, 16-oz bulk pack at $4.69, plus BOGO Progresso broth. Browned sausage, soft potatoes and a big pile of kale in a lightly creamy broth, finished with lemon. One pot, with crusty bread for dunking.",
-   "serves": 4,
-   "active": "35 min",
-   "total": "45 min",
-   "warn": "Recipe doubled, so use your biggest pot (6 qt or more). It makes about 8 bowls: seconds for Paul and lunch on Friday. The recipe calls for turkey sausage; this uses the deal pork sausage, so pour off the extra fat. The optional bacon is left out. Mild sausage, with pepper flakes on the side.",
-   "image": "https://www.wellplated.com/wp-content/uploads/2026/10/Best-Zuppa-Toscana-Olive-Garden-Copycat-Recipe.jpg",
-   "alt": "Bowl of zuppa toscana with sausage, kale and potatoes in a creamy broth",
-   "ingredients": [
-    {
-     "group": "Soup (recipe x2)",
-     "items": [
-      "1 Tbsp olive oil",
-      "2 lb mild Italian pork sausage, bulk",
-      "2 medium yellow onions, diced 1/4 inch",
-      "6 garlic cloves, minced",
-      "1 tsp kosher salt, plus more to taste",
-      "1/2 tsp black pepper",
-      "12 cups chicken broth (3 cartons)",
-      "2 large russet potatoes (about 20 oz), peeled and cut in 1/4-inch cubes",
-      "2 bunches curly kale, stems removed, chopped (about 12 cups)",
-      "1 cup half-and-half",
-      "4 Tbsp lemon juice (about 2 lemons)"
-     ]
-    },
-    {
-     "group": "To serve",
-     "items": [
-      "Crusty bread, warmed",
-      "Red pepper flakes on the side"
-     ]
-    }
-   ],
-   "directions": [
-    "Heat the oil in your biggest pot over medium. Add the sausage and cook, breaking it up, until browned and crisp in spots, about 8 min for this amount. Lift it out with a slotted spoon onto a paper towel-lined plate. Pour off all but about 1 Tbsp of the fat.",
-    "Add the onions and cook, stirring, until soft and translucent, about 5 min. Add the garlic, salt and pepper and cook 1 min.",
-    "Add the broth and potatoes. Bring to a rapid simmer over high heat, then lower the heat, partly cover, and simmer 6-8 min, until the potatoes are fork-tender (longer if you cut them bigger than 1/4 inch).",
-    "Turn off the heat. Partly puree the soup with an immersion blender, or blend about 4 cups in a blender (lid vented, covered with a towel) and pour it back. This is what makes it creamy without much cream.",
-    "Bring back to a simmer. Add the sausage and kale and cook, stirring the kale under, until just wilted, 2-3 min.",
-    "Stir in the half-and-half and lemon juice. Taste and add salt and pepper. Serve with warm bread, with pepper flakes at the table."
-   ],
-   "reuse": "Uses the last 3 cartons of BOGO broth (Wed used 1), the rest of the yellow onion bag, and the last 2 lemons. Leftovers reheat well for Friday lunch.",
-   "source": "https://www.wellplated.com/zuppa-toscana/"
+   "reuse": "Finishes the red peppers and red onions from Mon, the Campari tomatoes from Tue and the cilantro from Wed. Leftovers reheat well for Friday lunch.",
+   "source": "https://www.skinnytaste.com/picadillo-6-ww-pts/"
   }
  ]
 }
