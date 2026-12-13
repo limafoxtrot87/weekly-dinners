@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 6, 2026",
+  "updated": "Dec 13, 2026",
   "recipes": [
     {
       "id": "greek-turkey-meatballs-tzatziki-lemon-herb-rice-pickled-onio",
@@ -1746,6 +1746,241 @@
       ],
       "weeks": [
         "Mon 11/9"
+      ]
+    },
+    {
+      "id": "chicken-noodle-soup-carrots-celery-egg-noodles",
+      "name": "Chicken Noodle Soup with Carrots, Celery & Egg Noodles",
+      "source": "https://www.recipetineats.com/chicken-and-vegetable-noodle-soup/",
+      "image": "https://www.recipetineats.com/tachyon/2015/12/Chicken-Vegetable-Noodle-Soup_2.jpg",
+      "protein": "chicken (Monday's)",
+      "mealType": "Soup",
+      "active": "20 min",
+      "blurb": "THE DEAL: no new protein. It uses the second pack of Monday's BOGO GreenWise chicken, with Pacific Foods broth BOGO and White Mountain bread at $2.99. Thyme and oregano, chunky carrots and celery, wide egg noodles and a lot of chicken, finished with lemon and parsley. Fastest night of the week.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Soup (recipe x1.5)",
+          "items": [
+            "2 Tbsp olive oil",
+            "1 yellow onion, diced",
+            "3 garlic cloves, crushed",
+            "1 Tbsp dried thyme",
+            "1 Tbsp dried oregano",
+            "3 cups roughly chopped celery (about 6 ribs)",
+            "3 cups roughly chopped carrots (about 5 medium)",
+            "8 cups chicken broth (2 cartons)",
+            "1 cup water",
+            "9 oz wide egg noodles (three quarters of the bag)",
+            "About 6 cups shredded cooked chicken (Monday's plain chicken)",
+            "Salt and pepper",
+            "1/4 cup chopped parsley",
+            "Juice of 1/2 lemon (our addition)"
+          ]
+        },
+        {
+          "group": "To serve",
+          "items": [
+            "White Mountain bread, sliced, with butter",
+            "Grated Parmesan (optional)",
+            "Hot sauce on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oil in a Dutch oven or large pot over medium-low. Add the onion, garlic, thyme and oregano and cook 2 min.",
+        "Add the celery and carrots (rough chunks, not a fine dice, so they don't go mushy) and cook 3 min.",
+        "Add a splash of the broth and scrape the bottom of the pot, then pour in the rest of the broth and the water.",
+        "Turn the heat up to medium, bring to a simmer, cover and cook about 15 min, until the carrots are tender.",
+        "Add the egg noodles and cook until just tender, following the time on the bag (usually 6-8 min).",
+        "Stir in the shredded chicken and heat through, 2 min. Season with salt and pepper; boxed broth varies, so taste first.",
+        "Stir in the lemon juice and parsley. Serve with the bread, Parmesan and hot sauce at the table."
+      ],
+      "weeks": [
+        "Mon 12/14"
+      ]
+    },
+    {
+      "id": "one-pot-turkey-bolognese-butter-lettuce-cucumber-salad",
+      "name": "One-Pot Turkey Bolognese with Butter Lettuce & Cucumber Salad",
+      "source": "https://www.skinnytaste.com/turkey-bolognese/",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2026/02/One-Pot-Turkey-Bolognese-19.jpg",
+      "protein": "turkey",
+      "mealType": "One-pot pasta",
+      "active": "30 min",
+      "blurb": "THE DEAL: Jennie-O 93% lean ground turkey, Buy 1 Get 1 FREE, plus Barilla pasta BOGO, Pacific Foods broth BOGO, butterhead lettuce at $2.99 and baby cucumbers BOGO. Ground turkey, onion, carrot and celery simmered with crushed tomatoes, and the pasta cooks right in the sauce, so there is one pot and no draining. A lemony butter lettuce salad on the side.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Turkey bolognese (recipe x2, pasta x1.6)",
+          "items": [
+            "2 lb 93% lean ground turkey (both packs)",
+            "2 tsp kosher salt",
+            "1 Tbsp olive oil, plus cooking spray",
+            "1 yellow onion, chopped",
+            "2 medium carrots, peeled and chopped",
+            "2 celery ribs, chopped",
+            "1/4 cup tomato paste",
+            "2 garlic cloves, minced",
+            "1 lb fusilli or mezze rigatoni",
+            "3 cups crushed tomatoes (most of the 28-oz can)",
+            "4 cups chicken broth (1 carton)",
+            "1/2 cup grated Parmesan, plus more at the table",
+            "Chopped parsley to finish",
+            "Red pepper flakes on the side"
+          ]
+        },
+        {
+          "group": "Butter lettuce salad (our side)",
+          "items": [
+            "2 heads butterhead lettuce, torn",
+            "4-5 baby cucumbers, sliced",
+            "Juice of 1 lemon, 3 Tbsp olive oil, 1 tsp Dijon mustard, salt and pepper",
+            "Shaved Parmesan"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat a large Dutch oven or deep pot over medium-high. Spray with oil and brown the turkey with the 2 tsp salt, breaking it into small pieces, until no longer pink, 7-9 min. Scoop it out and set aside.",
+        "Add the olive oil, onion, carrots and celery to the pot. Cook, stirring now and then, until they start to soften, about 5 min.",
+        "Stir in the tomato paste and garlic and cook 2 min, until everything is coated and the paste darkens a little.",
+        "Add the dry pasta, the turkey, the crushed tomatoes and the broth. Stir, bring to a boil, then turn down to medium-low for a gentle simmer.",
+        "Cover and cook, stirring every few minutes, until the pasta is tender and most of the liquid is absorbed, about 15 min. If it looks dry before the pasta is done, add a splash of water.",
+        "While it simmers, shake the lemon juice, 3 Tbsp oil, Dijon, salt and pepper in a jar. Toss with the lettuce and cucumbers right before serving and top with shaved Parmesan.",
+        "Take the pot off the heat and stir in the 1/2 cup Parmesan. Serve topped with more Parmesan and parsley, red pepper flakes at the table."
+      ],
+      "weeks": [
+        "Mon 12/14"
+      ]
+    },
+    {
+      "id": "paprika-brown-sugar-baked-chicken-crispy-potato-wedges-lemon",
+      "name": "Paprika-Brown Sugar Baked Chicken with Crispy Potato Wedges & Lemon-Parmesan Broccoli",
+      "source": "https://www.recipetineats.com/oven-baked-chicken-breast/",
+      "image": "https://www.recipetineats.com/tachyon/2018/05/Oven-Baked-Chicken-Breast_-with-Garlic-Butter-Kale-Rice.jpg",
+      "protein": "chicken",
+      "mealType": "Sheet pan",
+      "active": "35 min",
+      "blurb": "THE DEAL: GreenWise boneless skinless chicken breast, Buy 1 Get 1 FREE, plus the 5-lb bag of russets at $4.99 and broccoli florets 2 lb for $6.99. Thin chicken breasts with a paprika, oregano and brown sugar rub that caramelizes in a hot oven in 18 minutes, with oven potato wedges and garlicky broccoli finished with lemon and Parmesan.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Baked chicken (seasoning x2)",
+          "items": [
+            "About 2 1/2 lb chicken breast (one of the two packs), halved horizontally into thin steaks",
+            "4 tsp olive oil",
+            "3 Tbsp brown sugar",
+            "2 tsp paprika",
+            "2 tsp dried oregano",
+            "1/2 tsp garlic powder",
+            "1 tsp kosher salt",
+            "1 tsp black pepper",
+            "Chopped parsley to finish"
+          ]
+        },
+        {
+          "group": "Wednesday's chicken (cook tonight, keep plain)",
+          "items": [
+            "About 2 1/2 lb chicken breast (the other pack), halved horizontally",
+            "1 Tbsp olive oil, 1 tsp kosher salt, 1/2 tsp black pepper, 1 tsp dried thyme"
+          ]
+        },
+        {
+          "group": "Potato wedges (our side)",
+          "items": [
+            "About 3 lb russet potatoes (5-6 medium), scrubbed, each cut in 8 wedges",
+            "3 Tbsp olive oil",
+            "1 tsp kosher salt, 1 tsp paprika, 1/2 tsp garlic powder, black pepper"
+          ]
+        },
+        {
+          "group": "Lemon-Parmesan broccoli (our side)",
+          "items": [
+            "1 lb broccoli florets (half the bag)",
+            "1 Tbsp olive oil, 3 garlic cloves, sliced",
+            "Juice of 1/2 lemon, 2 Tbsp grated Parmesan, salt",
+            "Hot sauce on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oven to 425°F with racks in the upper and lower thirds.",
+        "Toss the potato wedges with 3 Tbsp oil, the salt, paprika, garlic powder and pepper on a sheet pan and spread them out cut side down. Roast on the lower rack about 40 min, flipping once halfway, until deep golden and crisp.",
+        "While the potatoes start, slice every chicken breast in half horizontally into two thin steaks, no thicker than about 1/2 inch at the thickest point. Pound any thick spots flat with your fist.",
+        "Wednesday's chicken first: line a sheet pan with foil, then parchment. Lay half the chicken on it, rub with 1 Tbsp oil and sprinkle both sides with 1 tsp salt, 1/2 tsp pepper and the thyme. Bake on the upper rack 18 min, until 165°F inside. Set aside to cool.",
+        "Mix the brown sugar, paprika, oregano, garlic powder, 1 tsp salt and 1 tsp pepper. Line a second pan with foil and parchment. Lay the rest of the chicken on it upside down, drizzle with 2 tsp oil, rub, and sprinkle with half the seasoning. Flip, drizzle with the other 2 tsp oil, rub, and sprinkle with the rest, covering as much of the surface as you can.",
+        "When the plain chicken comes out, bake the seasoned chicken on the upper rack 18 min, until the surface is golden and caramelized and it reads 165°F.",
+        "While it bakes, heat 1 Tbsp oil in a large skillet over medium-high. Add the broccoli and a pinch of salt and cook 2 min, add the garlic and 1/4 cup water, cover and steam 3-4 min until bright and crisp-tender. Uncover, squeeze over the lemon and toss with the Parmesan.",
+        "Move the chicken straight to plates, rest 3-5 min, and scatter with parsley. Serve with the wedges and broccoli, hot sauce for whoever wants it.",
+        "Before bed: shred or dice the plain chicken (you should have about 6 cups) and refrigerate it in a covered container. That's Wednesday's protein done."
+      ],
+      "weeks": [
+        "Mon 12/14"
+      ]
+    },
+    {
+      "id": "pork-tenderloin-creamy-mustard-sauce-mashed-potatoes-garlic-",
+      "name": "Pork Tenderloin with Creamy Mustard Sauce, Mashed Potatoes & Garlic Broccoli",
+      "source": "https://www.recipetineats.com/pork-tenderloin-with-creamy-mustard-sauce/",
+      "image": "https://www.recipetineats.com/tachyon/2021/05/Pork-Tenderloin-with-Creamy-Mustard-Sauce_4.jpg",
+      "protein": "pork",
+      "mealType": "Skillet + oven",
+      "active": "35 min",
+      "blurb": "THE DEAL: Publix extra lean pork tenderloin, $4.99/lb, plus the rest of the $4.99 russets and the $6.99 broccoli florets. Two tenderloins seared in a skillet and finished in the oven, then a three-minute Dijon and whole grain mustard pan sauce made in the same skillet. Mashed potatoes to catch the sauce and garlicky broccoli next to it.",
+      "servings": "",
+      "ingredients": [
+        {
+          "group": "Pork (as written, for 2 tenderloins)",
+          "items": [
+            "2 pork tenderloins (about 2 1/2 lb total), silver skin trimmed",
+            "1 tsp kosher salt",
+            "1 tsp black pepper",
+            "2 Tbsp vegetable or olive oil"
+          ]
+        },
+        {
+          "group": "Creamy mustard sauce",
+          "items": [
+            "1/2 cup heavy cream",
+            "1 Tbsp Dijon mustard",
+            "1 Tbsp whole grain mustard (or 1/2 Tbsp more Dijon)",
+            "4 tsp finely chopped parsley",
+            "1/2 tsp kosher salt",
+            "1/2 tsp black pepper",
+            "1-2 Tbsp water, as needed"
+          ]
+        },
+        {
+          "group": "Mashed potatoes (our side)",
+          "items": [
+            "About 2 lb russet potatoes (the rest of the bag), peeled, in 1 1/2-inch chunks",
+            "4 Tbsp butter",
+            "The other 1/2 cup heavy cream plus about 1/2 cup milk, warmed",
+            "1 tsp kosher salt, pepper"
+          ]
+        },
+        {
+          "group": "Garlic broccoli (our side)",
+          "items": [
+            "1 lb broccoli florets (the rest of the bag)",
+            "1 Tbsp butter or olive oil, 3 garlic cloves, sliced",
+            "Juice of 1/2 lemon, salt"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oven to 390°F. Put the potatoes in a pot of cold salted water, bring to a boil and cook 15-18 min, until a knife slides in easily.",
+        "Sprinkle the tenderloins all over with 1 tsp salt and 1 tsp pepper.",
+        "Heat the oil in a large oven-proof skillet over medium-high. Sear the pork until golden on all four sides, about 5 min total.",
+        "Move the skillet to the oven and roast 13-18 min, until a thermometer in the thickest part reads 145-149°F. Start checking at 12 min; Publix tenderloins run a bit over 1 lb each.",
+        "Move the pork to a rack or plate and rest 5 min.",
+        "Drain the potatoes and mash with the butter, warm cream and milk, salt and pepper.",
+        "Broccoli: in a second skillet, melt the butter over medium-high, add the broccoli and a pinch of salt, cook 2 min, add the garlic and 1/4 cup water, cover and steam 3-4 min. Finish with the lemon juice.",
+        "Sauce: set the pork skillet over medium heat (careful, hot handle). Add 1/2 cup cream and both mustards and stir, scraping up the browned bits. When it is hot but not simmering, stir in 1/2 tsp salt, 1/2 tsp pepper and the parsley. Thin with a little water if it is too thick.",
+        "Slice the pork about 3/4 inch thick and serve over the mash with the sauce spooned on, broccoli alongside."
+      ],
+      "weeks": [
+        "Mon 12/14"
       ]
     },
     {
