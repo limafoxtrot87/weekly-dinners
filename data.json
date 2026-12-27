@@ -1,415 +1,465 @@
 {
- "week": "Mon 12/14",
- "generated": "Dec 13, 2026",
- "servings": 4,
- "store": "Publix",
- "pantryTitle": "Probably have (check before you leave)",
- "reuse": "Monday's BOGO chicken does two nights. Bake both packs on Monday: half gets the paprika-brown sugar rub for Monday's dinner, half bakes plain with thyme and becomes Wednesday's chicken noodle soup, so Wednesday has no raw meat. The 5-lb bag of russets is Monday's wedges and Thursday's mash; the 2-lb bag of broccoli florets splits Mon and Thu. Carrots, celery and onions go into both Tuesday's bolognese and Wednesday's soup, and the broth BOGO covers both. One bunch of parsley, one wedge of Parmesan and one bag of lemons run all week; Thursday's leftover cream goes into the mash. Deals behind the menu: GreenWise boneless skinless chicken breast BOGO, Jennie-O 93% lean ground turkey BOGO, Publix pork tenderloin $4.99/lb, Barilla pasta BOGO, Pacific Foods broth BOGO, russet potatoes 5 lb $4.99, broccoli florets 2 lb $6.99, butterhead lettuce $2.99, baby cucumbers BOGO, Publix Parmesan $4.99, White Mountain bread $2.99.",
- "sections": [
-  {
-   "name": "Produce",
-   "items": [
+  "week": "Mon 12/28",
+  "generated": "Dec 27, 2026",
+  "servings": 4,
+  "store": "Publix",
+  "pantryTitle": "Probably have (check before you leave)",
+  "reuse": "Tuesday's BOGO chicken tenderloins do two nights. Cook all of it on Tuesday: about 2 1/2 lb gets the teriyaki sauce for dinner, about 2 lb is seared plain with salt, pepper and oregano and goes in the fridge, so Thursday's New Year's Eve pasta needs no raw meat and takes 20 minutes. The De Cecco BOGO is one box of orzo for Monday and one box of bowties for Thursday. Three pints of cherry tomatoes split Mon (2) and Wed (1); one 10-oz spinach splits Mon's orzo and Thu's pasta; three shallots split Mon (2) and Wed (1); garlic runs all four nights. Deals behind the menu: GreenWise chicken breast tenderloins BOGO, Publix thin-sliced boneless pork loin chops BOGO, Argentine red shrimp $12.99/lb, De Cecco pasta BOGO, Hass avocados $0.99 each, russet potatoes 5 lb $3.99, broccoli 2 for $6, Mahatma sticky rice 32 oz $2.99, California Sun-Dry sun-dried tomatoes $4.49.",
+  "sections": [
     {
-     "text": "1 bag Publix Idaho russet potatoes, 5 lb",
-     "tags": ["Mon", "Thu"],
-     "flag": "DEAL $4.99. About 3 lb Mon (wedges), the rest Thu (mash)"
+      "name": "Produce",
+      "items": [
+        {
+          "text": "3 pints cherry or grape tomatoes",
+          "tags": [
+            "Mon",
+            "Wed"
+          ],
+          "flag": "2 pints Mon (saganaki), 1 pint Wed (avocado salad)"
+        },
+        {
+          "text": "1 bag or clamshell baby spinach, 10 oz",
+          "tags": [
+            "Mon",
+            "Thu"
+          ],
+          "flag": "About a third Mon, the rest Thu. Pick the latest date; it has to last to Thursday"
+        },
+        {
+          "text": "3 shallots",
+          "tags": [
+            "Mon",
+            "Wed"
+          ],
+          "flag": "2 Mon, 1 Wed"
+        },
+        {
+          "text": "3 heads garlic",
+          "tags": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu"
+          ],
+          "flag": "About 25 cloves across the week: 5 Mon, 6 Tue, 8 Wed, 6 Thu"
+        },
+        {
+          "text": "2 lemons",
+          "tags": [
+            "Mon"
+          ]
+        },
+        {
+          "text": "1 bunch fresh dill",
+          "tags": [
+            "Mon"
+          ]
+        },
+        {
+          "text": "2 pkgs broccoli",
+          "tags": [
+            "Tue"
+          ],
+          "flag": "DEAL 2 for $6 (broccoli or Brussels sprouts, mix and match)"
+        },
+        {
+          "text": "1 bunch scallions",
+          "tags": [
+            "Tue"
+          ]
+        },
+        {
+          "text": "1 knob fresh ginger, about 2 inches",
+          "tags": [
+            "Tue"
+          ]
+        },
+        {
+          "text": "1 bag Publix Idaho russet potatoes, 5 lb",
+          "tags": [
+            "Wed"
+          ],
+          "flag": "DEAL $3.99. Wed uses about 3 lb; the rest keep for weeks"
+        },
+        {
+          "text": "3 Hass avocados",
+          "tags": [
+            "Wed"
+          ],
+          "flag": "DEAL $0.99 each. Buy them firm-ripe; they have until Wednesday"
+        },
+        {
+          "text": "3 limes",
+          "tags": [
+            "Wed"
+          ],
+          "flag": "1 for the pork, 1 for the salad, 1 for wedges"
+        },
+        {
+          "text": "1 bunch cilantro",
+          "tags": [
+            "Wed"
+          ]
+        },
+        {
+          "text": "1 jar California Sun-Dry julienne-cut sun-dried tomatoes in oil, 8 oz",
+          "tags": [
+            "Thu"
+          ],
+          "flag": "DEAL $4.49. Usually shelved in produce"
+        }
+      ]
     },
     {
-     "text": "1 bag broccoli florets, 2 lb",
-     "tags": ["Mon", "Thu"],
-     "flag": "DEAL $6.99. Half Mon, half Thu"
+      "name": "Deli",
+      "items": [
+        {
+          "text": "1 block feta, 8 oz",
+          "tags": [
+            "Mon"
+          ],
+          "flag": "Block, not crumbles; it gets cubed"
+        },
+        {
+          "text": "1 wedge Parmesan, about 5 oz",
+          "tags": [
+            "Thu"
+          ],
+          "flag": "Need 1 cup grated plus extra at the table. Skip if last week's wedge still has that much"
+        },
+        {
+          "text": "1 small tub pitted kalamata olives",
+          "tags": [
+            "Mon"
+          ],
+          "flag": "Need 1/2 cup. A jar from the olive aisle is fine too"
+        }
+      ]
     },
     {
-     "text": "3 lemons",
-     "tags": ["Mon", "Tue", "Wed", "Thu"],
-     "flag": "Half Mon, 1 Tue, half Wed, half Thu"
+      "name": "Meat & Seafood",
+      "items": [
+        {
+          "text": "2 lb Argentine red shrimp, jumbo 16-20 (seafood counter)",
+          "tags": [
+            "Mon"
+          ],
+          "flag": "DEAL $12.99/lb. Ask for peeled and deveined; if they only have shell-on, buy 2 1/4 lb and peel them (adds 10 min). Previously frozen, so cook them Monday and do not refreeze"
+        },
+        {
+          "text": "4 packs GreenWise chicken breast tenderloins (about 4 1/2 lb total)",
+          "tags": [
+            "Tue",
+            "Thu"
+          ],
+          "flag": "BOGO FREE: pay for 2. All of it is cooked Tuesday; about 2 lb is held plain for Thu's pasta. If the packs run 1 1/2 lb each, 3 packs is enough"
+        },
+        {
+          "text": "2 packs Publix thin-sliced boneless pork loin chops (about 2 1/2 to 3 lb total)",
+          "tags": [
+            "Wed"
+          ],
+          "flag": "BOGO FREE. Use-by date should clear Wednesday, or freeze and thaw Tue night"
+        }
+      ]
     },
     {
-     "text": "2 heads garlic",
-     "tags": ["Mon", "Tue", "Wed", "Thu"],
-     "flag": "About 11 cloves across the week"
+      "name": "Dairy & Eggs",
+      "items": [
+        {
+          "text": "1 half-pint heavy whipping cream (8 oz)",
+          "tags": [
+            "Thu"
+          ]
+        }
+      ]
     },
     {
-     "text": "1 bunch flat-leaf parsley",
-     "tags": ["Mon", "Tue", "Wed", "Thu"]
-    },
-    {
-     "text": "2 yellow onions",
-     "tags": ["Tue", "Wed"],
-     "flag": "1 Tue, 1 Wed. Skip if the 3-lb bag from two weeks ago still has two"
-    },
-    {
-     "text": "1 bag carrots, 2 lb",
-     "tags": ["Tue", "Wed"],
-     "flag": "2 Tue, about 5 Wed"
-    },
-    {
-     "text": "1 bunch celery",
-     "tags": ["Tue", "Wed"],
-     "flag": "2 ribs Tue, about 6 Wed"
-    },
-    {
-     "text": "2 heads butterhead (hydro) lettuce",
-     "tags": ["Tue"],
-     "flag": "DEAL $2.99 each"
-    },
-    {
-     "text": "1 pack baby seedless cucumbers, 16 oz",
-     "tags": ["Tue"],
-     "flag": "BOGO FREE. The second pack is free; it's a snack for the week"
+      "name": "Center Aisles",
+      "items": [
+        {
+          "text": "1 box De Cecco orzo, 1 lb",
+          "tags": [
+            "Mon"
+          ],
+          "flag": "BOGO FREE with the box below. If there is no De Cecco orzo, take two boxes of bowties for the BOGO and buy any brand of orzo"
+        },
+        {
+          "text": "1 box De Cecco farfalle (bowties), 1 lb",
+          "tags": [
+            "Thu"
+          ],
+          "flag": "BOGO FREE (this is the free one). Penne or fusilli works too"
+        },
+        {
+          "text": "1 bag Mahatma sticky rice, 32 oz",
+          "tags": [
+            "Tue"
+          ],
+          "flag": "DEAL $2.99. Skip if there is jasmine rice in the pantry; Tue needs 2 cups dry"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Bakery",
-   "items": [
+  ],
+  "pantry": [
     {
-     "text": "1 loaf White Mountain bread",
-     "tags": ["Wed"],
-     "flag": "DEAL $2.99. For the soup. Glance at the label for cornmeal"
+      "text": "Olive oil (about 1/2 cup this week; Pompeian 16 oz and Filippo Berio 25 oz are both BOGO if you're low), kosher salt, black pepper",
+      "tags": [
+        "all"
+      ]
+    },
+    {
+      "text": "Low sodium soy sauce (1/2 cup + 2 Tbsp), honey (6 Tbsp), rice vinegar (2 Tbsp), vegetable or canola oil (3 Tbsp)",
+      "tags": [
+        "Tue"
+      ]
+    },
+    {
+      "text": "Dried oregano, garlic powder",
+      "tags": [
+        "Tue",
+        "Thu"
+      ]
+    },
+    {
+      "text": "Ground cumin, chili powder, paprika (1 tsp each)",
+      "tags": [
+        "Wed"
+      ]
+    },
+    {
+      "text": "Butter (2 Tbsp); 1/2 cup dry white wine or chicken broth (College Inn 32 oz is BOGO if you have neither)",
+      "tags": [
+        "Thu"
+      ]
+    },
+    {
+      "text": "Foil",
+      "tags": [
+        "Wed"
+      ]
+    },
+    {
+      "text": "Red pepper flakes, sriracha or hot sauce (heat on the side)",
+      "tags": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ]
     }
-   ]
-  },
-  {
-   "name": "Deli",
-   "items": [
+  ],
+  "dinners": [
     {
-     "text": "1 wedge Publix Parmesan, 8 oz (deli specialty cheese case)",
-     "tags": ["Mon", "Tue", "Wed"],
-     "flag": "DEAL $4.99. Most of it Tue; a little on Mon's broccoli and Wed's soup"
+      "day": "Mon",
+      "name": "Shrimp Saganaki with Tomatoes, Olives & Feta over Lemon-Dill Orzo",
+      "protein": "shrimp",
+      "mealType": "Skillet",
+      "blurb": "THE DEAL: Argentine red shrimp, jumbo 16-20, $12.99/lb at the seafood counter, plus De Cecco pasta Buy 1 Get 1 FREE (the orzo). Greek skillet shrimp: cherry tomatoes burst into a garlicky sauce with kalamata olives, shrimp steamed in it for 3 minutes, finished with lemon, dill and cubes of feta, over orzo with spinach.",
+      "serves": 4,
+      "active": "30 min",
+      "total": "35 min",
+      "warn": "Shrimp is on Monday on purpose: it is counter shrimp that was previously frozen, so it gets cooked the day after shopping. Argentine reds cook faster than regular shrimp and turn mushy if overdone; pull them the moment they curl. Olives are halved and stirred in; leave them in a bowl on the side if the kids object.",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2024/12/Shrimp-Saganaki-01.jpg",
+      "alt": "Bowl of orzo topped with shrimp, burst cherry tomatoes, kalamata olives, cubes of feta and fresh dill",
+      "ingredients": [
+        {
+          "group": "Shrimp saganaki (recipe x1.6)",
+          "items": [
+            "2 lb jumbo shrimp, peeled and deveined, patted dry",
+            "2 Tbsp olive oil",
+            "2 shallots, chopped (a generous 1/3 cup)",
+            "5 cloves garlic, chopped",
+            "2 pints cherry tomatoes, halved (about 3 1/2 cups)",
+            "1/2 cup pitted kalamata olives, halved",
+            "1 1/4 cups water",
+            "Zest and juice of 1 1/2 lemons",
+            "1/3 cup finely chopped fresh dill, plus a little more for the orzo",
+            "8 oz block feta, cut in small cubes",
+            "Kosher salt and black pepper"
+          ]
+        },
+        {
+          "group": "Lemon-dill orzo with spinach (our side)",
+          "items": [
+            "12 oz orzo (3/4 of the box)",
+            "About 3 big handfuls baby spinach (a third of the bag)",
+            "1 Tbsp olive oil, juice of the remaining 1/2 lemon, 1 Tbsp chopped dill, salt",
+            "Red pepper flakes on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Put a large pot of salted water on to boil for the orzo. Halve the tomatoes and olives, chop the shallots, garlic and dill, cube the feta, zest and juice the lemons. Pat the shrimp dry and season lightly with salt and pepper.",
+        "Heat 2 Tbsp olive oil in your widest deep skillet (12 inch, with a lid) over medium heat. Add the shallots and garlic and cook 2 to 3 min, until fragrant.",
+        "Add the tomatoes and cook 5 to 6 min, stirring often, until they burst and start to break down.",
+        "Drop the orzo into the boiling water now and cook to the package time (about 9 min).",
+        "Add the olives and 1 1/4 cups water to the skillet, stir, and turn the heat down to medium-low. Simmer 3 to 4 min until saucy and slightly thickened. Taste and salt it (go easy; the olives and feta are salty).",
+        "Nestle the shrimp into the tomatoes in one layer, cover, and cook about 3 min, until just pink and curled. Argentine reds start out pink, so go by the curl and by the flesh turning opaque. Take the pan off the heat.",
+        "Stir in the zest and juice of 1 1/2 lemons and the dill, then scatter the feta over the top.",
+        "Drain the orzo and return it to the hot pot. Stir in the spinach until it wilts, then 1 Tbsp olive oil, the juice of the last 1/2 lemon, 1 Tbsp dill and a pinch of salt.",
+        "Spoon the shrimp and sauce over bowls of orzo. Red pepper flakes at the table."
+      ],
+      "reuse": "The third pint of cherry tomatoes and the third shallot go into Wednesday's avocado salad. The rest of the spinach is Thursday's pasta. The De Cecco BOGO's other box is Thursday's bowties. The last 1/4 box of orzo goes in the pantry.",
+      "source": "https://www.skinnytaste.com/shrimp-saganaki/"
+    },
+    {
+      "day": "Tue",
+      "name": "Chicken Teriyaki with Sticky Rice & Roasted Broccoli",
+      "protein": "chicken",
+      "mealType": "Skillet + oven",
+      "blurb": "THE DEAL: GreenWise chicken breast tenderloins, Buy 1 Get 1 FREE, plus broccoli 2 for $6 and Mahatma sticky rice $2.99. Bite-size chicken seared golden and simmered in a honey, soy, ginger and garlic sauce until sticky, over rice with hot-oven broccoli.",
+      "serves": 4,
+      "active": "40 min",
+      "total": "45 min",
+      "warn": "COOK ONCE, EAT TWICE: all the chicken is cooked tonight. Sear about 2 lb plain FIRST for Thursday's pasta, then make the teriyaki. NO CORNSTARCH: the source recipe thickens the sauce with 1 Tbsp cornstarch; this version leaves it out and simmers the sauce 2 to 3 min longer instead. Sauce is mild; red pepper flakes or sriracha on the side.",
+      "image": "https://www.wellplated.com/wp-content/uploads/2023/03/Best-Teriyaki-Chicken.jpg",
+      "alt": "Bowl of glossy teriyaki chicken pieces with sliced scallions over rice, with broccoli, carrots and snow peas",
+      "ingredients": [
+        {
+          "group": "Chicken teriyaki (recipe x2, cornstarch left out)",
+          "items": [
+            "About 2 1/2 lb chicken tenderloins, cut into bite-size pieces",
+            "1/2 cup plus 2 Tbsp low sodium soy sauce, divided",
+            "1/2 tsp kosher salt, 1/2 tsp black pepper",
+            "1/2 cup water",
+            "6 Tbsp honey",
+            "2 Tbsp rice vinegar",
+            "2 Tbsp minced garlic (about 6 cloves)",
+            "2 Tbsp minced fresh ginger (about a 2-inch piece)",
+            "2 Tbsp canola or vegetable oil",
+            "6 scallions, chopped (about 1 cup), divided",
+            "Red pepper flakes or sriracha on the side"
+          ]
+        },
+        {
+          "group": "Thursday's chicken (cook tonight, keep plain)",
+          "items": [
+            "About 2 lb chicken tenderloins, left whole",
+            "1 Tbsp oil, 1 tsp kosher salt, 1/2 tsp black pepper, 1 tsp dried oregano, 1/2 tsp garlic powder"
+          ]
+        },
+        {
+          "group": "Rice and broccoli (our sides)",
+          "items": [
+            "2 cups sticky or jasmine rice, cooked by the package directions",
+            "2 pkgs broccoli, cut into florets",
+            "2 Tbsp olive oil, 1/2 tsp kosher salt, black pepper"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oven to 425°F. Start the rice by the package directions (it takes about 20 min and holds, covered, off the heat).",
+        "Toss the broccoli with 2 Tbsp olive oil, 1/2 tsp salt and pepper on a sheet pan. Roast 18 to 20 min, until tender with browned edges.",
+        "Thursday's chicken first: season about 2 lb of whole tenderloins with 1 tsp salt, 1/2 tsp pepper, the oregano and garlic powder. Heat 1 Tbsp oil in a large nonstick skillet over medium-high. Cook 3 to 4 min per side, in two batches if they don't fit in one layer, until golden and 165°F inside. Cool on a plate, then refrigerate in a covered container. Wipe out the skillet.",
+        "Cut the remaining 2 1/2 lb chicken into bite-size pieces. Toss in a bowl with 2 Tbsp of the soy sauce, 1/2 tsp salt and 1/2 tsp pepper.",
+        "In a measuring cup whisk the water, honey, rice vinegar, garlic, ginger and the remaining 1/2 cup soy sauce.",
+        "Heat 1 Tbsp oil in the skillet over medium-high until shimmering. Add half the chicken in a single layer. Leave it alone 2 to 3 min until deeply golden, then turn and cook 2 to 3 min more until browned and cooked through. Move to a plate. Repeat with the second Tbsp of oil and the rest of the chicken.",
+        "Return all the chicken to the skillet. Pour in the sauce and simmer, stirring often, 4 to 5 min, until it reduces to a sticky glaze that coats the chicken. (The original thickens with cornstarch in 1 to 2 min; without it the sauce just needs the extra time.)",
+        "Stir in about two-thirds of the scallions. Serve over rice with the broccoli, the rest of the scallions on top and heat on the side."
+      ],
+      "reuse": "The plain 2 lb of chicken cooked tonight is Thursday's protein: it holds 2 days in the fridge and gets sliced into the sun-dried tomato pasta.",
+      "source": "https://www.wellplated.com/teriyaki-chicken/"
+    },
+    {
+      "day": "Wed",
+      "name": "Garlic-Lime Pork Chops with Crispy Roasted Potatoes & Avocado-Tomato Salad",
+      "protein": "pork",
+      "mealType": "Broiler + sheet pan",
+      "blurb": "THE DEAL: Publix lean boneless pork loin chops, thin-sliced, Buy 1 Get 1 FREE, plus Hass avocados $0.99 each and the 5-lb bag of russets at $3.99. Thin chops rubbed with garlic, cumin, chili powder, paprika and lime, broiled in under 8 minutes, with crisp oven potatoes and a lime-dressed avocado and tomato salad.",
+      "serves": 4,
+      "active": "30 min",
+      "total": "55 min",
+      "warn": "START BY 5:05 for a 6:00 dinner: the potatoes need 40 min in the oven and the pork marinates 20 min meanwhile (passive time). Thin-sliced chops broil fast, about 3 min per side; the recipe's 4 to 5 min is for thicker chops. Chili powder here is the mild American blend; hot sauce on the side.",
+      "image": "https://www.skinnytaste.com/wp-content/uploads/2009/03/Quick-Garlic-Lime-Marinated-Pork-Chops.jpg",
+      "alt": "Broiled pork chop with a browned spice crust, topped with a lime wedge, next to rice with cilantro and a wedge of avocado",
+      "ingredients": [
+        {
+          "group": "Garlic-lime pork chops (seasoning x2)",
+          "items": [
+            "About 2 1/2 lb thin-sliced boneless pork loin chops, any fat trimmed",
+            "8 cloves garlic, crushed or finely minced",
+            "1 tsp ground cumin",
+            "1 tsp chili powder",
+            "1 tsp paprika",
+            "2 tsp kosher salt, black pepper",
+            "Zest of 1 lime (about 2 tsp) and juice of 1 lime"
+          ]
+        },
+        {
+          "group": "Crispy roasted potatoes (our side)",
+          "items": [
+            "About 3 lb russet potatoes (5 to 6 medium), scrubbed, cut in 3/4-inch chunks",
+            "3 Tbsp olive oil, 1 tsp kosher salt, black pepper"
+          ]
+        },
+        {
+          "group": "Avocado-tomato salad (our side)",
+          "items": [
+            "3 avocados, cut in chunks",
+            "1 pint cherry tomatoes, halved",
+            "1 shallot, thinly sliced",
+            "1/2 cup chopped cilantro",
+            "Juice of 1 lime, 1 Tbsp olive oil, 1/2 tsp kosher salt",
+            "Lime wedges and hot sauce on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Heat the oven to 450°F with one rack in the lower third and one about 5 inches under the broiler.",
+        "Toss the potato chunks with 3 Tbsp olive oil, 1 tsp salt and pepper on a sheet pan and spread them out in one layer. Roast on the lower rack about 40 min, turning once halfway, until deep golden and crisp.",
+        "While the potatoes roast, put the pork in a large bowl with the garlic, cumin, chili powder, paprika, 2 tsp salt, pepper, the lime zest and the juice of 1 lime. Rub it in well. Let it sit at least 20 min.",
+        "Make the salad base: toss the tomatoes, shallot and cilantro with the juice of 1 lime, 1 Tbsp olive oil and 1/2 tsp salt. Do not cut the avocados yet.",
+        "When the potatoes have about 8 min left, line a second sheet pan or broiler pan with foil and lay the chops on it in one layer. Switch the oven to broil (leave the potatoes on the lower rack; they finish crisping there).",
+        "Broil the chops on the upper rack about 3 min per side, until browned at the edges and 145°F inside. Thin chops go from done to dry quickly, so check early. Rest 3 min.",
+        "Cut the avocados and fold them gently into the salad. Serve the chops with the potatoes, salad, lime wedges and hot sauce."
+      ],
+      "reuse": "The salad uses the third pint of cherry tomatoes and the third shallot from Monday's shop. Any extra chops from the second BOGO pack make sandwiches tomorrow, or freeze the pack raw. The other 2 lb of russets keep in the pantry.",
+      "source": "https://www.skinnytaste.com/garlic-lime-marinated-pork-chops/"
+    },
+    {
+      "day": "Thu",
+      "name": "Sun-Dried Tomato Chicken Pasta with Spinach & Parmesan",
+      "protein": "chicken (Tuesday's)",
+      "mealType": "Pasta",
+      "blurb": "THE DEAL: no new protein. This is the second half of Tuesday's BOGO chicken tenderloins, the free box from the De Cecco pasta BOGO and California Sun-Dry sun-dried tomatoes at $4.49. Bowties with chicken, sun-dried tomatoes, garlic and a lot of spinach in a light Parmesan cream sauce. A 20-minute dinner for New Year's Eve.",
+      "serves": 4,
+      "active": "20 min",
+      "total": "20 min",
+      "warn": "The chicken is already cooked (Tuesday), so it only gets warmed through; don't brown it again or it dries out. Lighter than the original: 1 cup of cream for a full pound of pasta, loosened with pasta water. The recipe's cayenne is left out; red pepper flakes on the side.",
+      "image": "https://www.wellplated.com/wp-content/uploads/2024/08/Easy-Sun-Dried-Tomato-Pasta-e1770417060358.jpg",
+      "alt": "Bowl of bowtie pasta with chicken, sun-dried tomatoes and wilted spinach, topped with grated Parmesan",
+      "ingredients": [
+        {
+          "group": "Pasta (recipe x2, with Tuesday's cooked chicken)",
+          "items": [
+            "1 lb farfalle (bowties)",
+            "2 Tbsp butter",
+            "About 2 lb cooked chicken tenderloins from Tuesday, cut into bite-size pieces",
+            "1 jar (8 oz) julienne-cut sun-dried tomatoes in oil, drained",
+            "6 cloves garlic, minced",
+            "1 tsp dried oregano",
+            "1/2 tsp kosher salt (the chicken is already seasoned), 1/2 tsp black pepper",
+            "1/2 cup dry white wine or chicken broth",
+            "1 cup heavy whipping cream",
+            "1 cup pasta cooking water, saved before draining",
+            "1 cup freshly grated Parmesan, plus more for serving",
+            "The rest of the baby spinach (4 to 5 big handfuls)",
+            "Red pepper flakes on the side"
+          ]
+        }
+      ],
+      "directions": [
+        "Bring a large pot of water to a boil and salt it well. Cook the pasta to al dente by the package time. Scoop out 1 cup of the cooking water, then drain.",
+        "While the pasta cooks, cut Tuesday's chicken into bite-size pieces, mince the garlic, drain the sun-dried tomatoes and grate the Parmesan.",
+        "Melt the butter in a large, deep skillet or Dutch oven over medium-low heat. Add the sun-dried tomatoes, garlic, oregano, salt and pepper and cook about 30 seconds, just until fragrant.",
+        "Add the wine or broth and cook about 2 min, stirring now and then, until mostly evaporated.",
+        "Add the chicken and stir 1 to 2 min, just until warmed through. Take the pan off the heat.",
+        "Add the cream, then the drained pasta, the spinach and 1 cup Parmesan. Stir until the spinach wilts and the sauce coats the pasta, adding pasta water a splash at a time (about 1/2 cup) until it is glossy rather than thick.",
+        "Taste for salt. Serve with more Parmesan and red pepper flakes at the table."
+      ],
+      "reuse": "Uses the plain chicken cooked on Tuesday, the second De Cecco box from Monday's BOGO and the rest of Monday's spinach.",
+      "source": "https://www.wellplated.com/sun-dried-tomato-pasta/"
     }
-   ]
-  },
-  {
-   "name": "Meat & Seafood",
-   "items": [
-    {
-     "text": "2 packs GreenWise boneless skinless chicken breast (about 5 lb total)",
-     "tags": ["Mon", "Wed"],
-     "flag": "BOGO FREE. Pick two packs of about 2 1/2 lb each. All of it is cooked Monday; half is for Wed's soup"
-    },
-    {
-     "text": "2 packs Jennie-O ground turkey, 93% lean, 16 oz",
-     "tags": ["Tue"],
-     "flag": "BOGO FREE"
-    },
-    {
-     "text": "1 pack Publix extra lean pork tenderloin (2 tenderloins, about 2 1/2 lb)",
-     "tags": ["Thu"],
-     "flag": "DEAL $4.99/lb. Tenderloin, not the bigger pork loin. Use-by date should clear Thursday, or freeze it and thaw Wed night"
-    }
-   ]
-  },
-  {
-   "name": "Dairy & Eggs",
-   "items": [
-    {
-     "text": "1 half-pint heavy cream (8 oz)",
-     "tags": ["Thu"],
-     "flag": "Half in the mustard sauce, half in the mashed potatoes"
-    }
-   ]
-  },
-  {
-   "name": "Center Aisles",
-   "items": [
-    {
-     "text": "1 box Barilla fusilli or mezze rigatoni, 16 oz",
-     "tags": ["Tue"],
-     "flag": "BOGO FREE (second box goes in the pantry). Regular, not Protein+: the recipe says protein pasta makes a thin sauce"
-    },
-    {
-     "text": "1 bag wide egg noodles, 12 oz",
-     "tags": ["Wed"],
-     "flag": "Uses about 9 oz"
-    },
-    {
-     "text": "4 cartons Pacific Foods organic chicken broth, 32 oz",
-     "tags": ["Tue", "Wed"],
-     "flag": "BOGO FREE: pay for 2. 1 Tue, 2 Wed, 1 spare for the pantry. Low sodium if they have it"
-    },
-    {
-     "text": "1 can crushed tomatoes, 28 oz",
-     "tags": ["Tue"]
-    },
-    {
-     "text": "1 small can tomato paste, 6 oz",
-     "tags": ["Tue"],
-     "flag": "Uses 1/4 cup"
-    },
-    {
-     "text": "1 jar whole grain mustard",
-     "tags": ["Thu"],
-     "flag": "Optional: if you skip it, use an extra 1/2 Tbsp Dijon"
-    }
-   ]
-  }
- ],
- "pantry": [
-  {
-   "text": "Olive oil (about 3/4 cup this week; Pompeian 16 oz is BOGO if you're low), kosher salt, black pepper",
-   "tags": ["all"]
-  },
-  {
-   "text": "Brown sugar (3 Tbsp), paprika (1 Tbsp), garlic powder, dried oregano, dried thyme",
-   "tags": ["Mon", "Wed"]
-  },
-  {
-   "text": "Dijon mustard",
-   "tags": ["Tue", "Thu"]
-  },
-  {
-   "text": "Butter (5 Tbsp), milk (1/2 cup), vegetable oil",
-   "tags": ["Thu"]
-  },
-  {
-   "text": "Foil and parchment paper, cooking spray",
-   "tags": ["Mon", "Tue"]
-  },
-  {
-   "text": "Red pepper flakes or hot sauce (heat on the side)",
-   "tags": ["Mon", "Tue", "Wed"]
-  }
- ],
- "dinners": [
-  {
-   "day": "Mon",
-   "name": "Paprika-Brown Sugar Baked Chicken with Crispy Potato Wedges & Lemon-Parmesan Broccoli",
-   "protein": "chicken",
-   "mealType": "Sheet pan",
-   "blurb": "THE DEAL: GreenWise boneless skinless chicken breast, Buy 1 Get 1 FREE, plus the 5-lb bag of russets at $4.99 and broccoli florets 2 lb for $6.99. Thin chicken breasts with a paprika, oregano and brown sugar rub that caramelizes in a hot oven in 18 minutes, with oven potato wedges and garlicky broccoli finished with lemon and Parmesan.",
-   "serves": 4,
-   "active": "35 min",
-   "total": "1 hr",
-   "warn": "START BY 5:00 for a 6:00 dinner. COOK ONCE, EAT TWICE: half the chicken bakes plain tonight and becomes Wednesday's soup. The chicken has to be thin (about 1/2 inch) or the 18 minutes won't work; GreenWise breasts are big, so slice them in half horizontally. Rub is sweet and mild; hot sauce on the side.",
-   "image": "https://www.recipetineats.com/tachyon/2018/05/Oven-Baked-Chicken-Breast_-with-Garlic-Butter-Kale-Rice.jpg",
-   "alt": "Baked chicken breast with a dark caramelized paprika and brown sugar crust, sliced, next to rice with kale",
-   "ingredients": [
-    {
-     "group": "Baked chicken (seasoning x2)",
-     "items": [
-      "About 2 1/2 lb chicken breast (one of the two packs), halved horizontally into thin steaks",
-      "4 tsp olive oil",
-      "3 Tbsp brown sugar",
-      "2 tsp paprika",
-      "2 tsp dried oregano",
-      "1/2 tsp garlic powder",
-      "1 tsp kosher salt",
-      "1 tsp black pepper",
-      "Chopped parsley to finish"
-     ]
-    },
-    {
-     "group": "Wednesday's chicken (cook tonight, keep plain)",
-     "items": [
-      "About 2 1/2 lb chicken breast (the other pack), halved horizontally",
-      "1 Tbsp olive oil, 1 tsp kosher salt, 1/2 tsp black pepper, 1 tsp dried thyme"
-     ]
-    },
-    {
-     "group": "Potato wedges (our side)",
-     "items": [
-      "About 3 lb russet potatoes (5-6 medium), scrubbed, each cut in 8 wedges",
-      "3 Tbsp olive oil",
-      "1 tsp kosher salt, 1 tsp paprika, 1/2 tsp garlic powder, black pepper"
-     ]
-    },
-    {
-     "group": "Lemon-Parmesan broccoli (our side)",
-     "items": [
-      "1 lb broccoli florets (half the bag)",
-      "1 Tbsp olive oil, 3 garlic cloves, sliced",
-      "Juice of 1/2 lemon, 2 Tbsp grated Parmesan, salt",
-      "Hot sauce on the side"
-     ]
-    }
-   ],
-   "directions": [
-    "Heat the oven to 425°F with racks in the upper and lower thirds.",
-    "Toss the potato wedges with 3 Tbsp oil, the salt, paprika, garlic powder and pepper on a sheet pan and spread them out cut side down. Roast on the lower rack about 40 min, flipping once halfway, until deep golden and crisp.",
-    "While the potatoes start, slice every chicken breast in half horizontally into two thin steaks, no thicker than about 1/2 inch at the thickest point. Pound any thick spots flat with your fist.",
-    "Wednesday's chicken first: line a sheet pan with foil, then parchment. Lay half the chicken on it, rub with 1 Tbsp oil and sprinkle both sides with 1 tsp salt, 1/2 tsp pepper and the thyme. Bake on the upper rack 18 min, until 165°F inside. Set aside to cool.",
-    "Mix the brown sugar, paprika, oregano, garlic powder, 1 tsp salt and 1 tsp pepper. Line a second pan with foil and parchment. Lay the rest of the chicken on it upside down, drizzle with 2 tsp oil, rub, and sprinkle with half the seasoning. Flip, drizzle with the other 2 tsp oil, rub, and sprinkle with the rest, covering as much of the surface as you can.",
-    "When the plain chicken comes out, bake the seasoned chicken on the upper rack 18 min, until the surface is golden and caramelized and it reads 165°F.",
-    "While it bakes, heat 1 Tbsp oil in a large skillet over medium-high. Add the broccoli and a pinch of salt and cook 2 min, add the garlic and 1/4 cup water, cover and steam 3-4 min until bright and crisp-tender. Uncover, squeeze over the lemon and toss with the Parmesan.",
-    "Move the chicken straight to plates, rest 3-5 min, and scatter with parsley. Serve with the wedges and broccoli, hot sauce for whoever wants it.",
-    "Before bed: shred or dice the plain chicken (you should have about 6 cups) and refrigerate it in a covered container. That's Wednesday's protein done."
-   ],
-   "reuse": "Cooks Wednesday's chicken. Shares the russets and the broccoli florets with Thu, the Parmesan with Tue and Wed, parsley and lemons with every night.",
-   "source": "https://www.recipetineats.com/oven-baked-chicken-breast/"
-  },
-  {
-   "day": "Tue",
-   "name": "One-Pot Turkey Bolognese with Butter Lettuce & Cucumber Salad",
-   "protein": "turkey",
-   "mealType": "One-pot pasta",
-   "blurb": "THE DEAL: Jennie-O 93% lean ground turkey, Buy 1 Get 1 FREE, plus Barilla pasta BOGO, Pacific Foods broth BOGO, butterhead lettuce at $2.99 and baby cucumbers BOGO. Ground turkey, onion, carrot and celery simmered with crushed tomatoes, and the pasta cooks right in the sauce, so there is one pot and no draining. A lemony butter lettuce salad on the side.",
-   "serves": 4,
-   "active": "30 min",
-   "total": "45 min",
-   "warn": "Recipe doubled for the turkey and sauce (2 lb turkey, so Paul gets a real portion) with one full pound of pasta; broth is scaled to the pasta. Use your biggest Dutch oven or deep pot. Stir every few minutes while it simmers so the pasta doesn't stick. The recipe's optional chili paste is left out; red pepper flakes at the table. Parsley stands in for the basil garnish.",
-   "image": "https://www.skinnytaste.com/wp-content/uploads/2026/02/One-Pot-Turkey-Bolognese-19.jpg",
-   "alt": "Bowl of fusilli in turkey bolognese with diced carrot and celery, topped with grated Parmesan and basil",
-   "ingredients": [
-    {
-     "group": "Turkey bolognese (recipe x2, pasta x1.6)",
-     "items": [
-      "2 lb 93% lean ground turkey (both packs)",
-      "2 tsp kosher salt",
-      "1 Tbsp olive oil, plus cooking spray",
-      "1 yellow onion, chopped",
-      "2 medium carrots, peeled and chopped",
-      "2 celery ribs, chopped",
-      "1/4 cup tomato paste",
-      "2 garlic cloves, minced",
-      "1 lb fusilli or mezze rigatoni",
-      "3 cups crushed tomatoes (most of the 28-oz can)",
-      "4 cups chicken broth (1 carton)",
-      "1/2 cup grated Parmesan, plus more at the table",
-      "Chopped parsley to finish",
-      "Red pepper flakes on the side"
-     ]
-    },
-    {
-     "group": "Butter lettuce salad (our side)",
-     "items": [
-      "2 heads butterhead lettuce, torn",
-      "4-5 baby cucumbers, sliced",
-      "Juice of 1 lemon, 3 Tbsp olive oil, 1 tsp Dijon mustard, salt and pepper",
-      "Shaved Parmesan"
-     ]
-    }
-   ],
-   "directions": [
-    "Heat a large Dutch oven or deep pot over medium-high. Spray with oil and brown the turkey with the 2 tsp salt, breaking it into small pieces, until no longer pink, 7-9 min. Scoop it out and set aside.",
-    "Add the olive oil, onion, carrots and celery to the pot. Cook, stirring now and then, until they start to soften, about 5 min.",
-    "Stir in the tomato paste and garlic and cook 2 min, until everything is coated and the paste darkens a little.",
-    "Add the dry pasta, the turkey, the crushed tomatoes and the broth. Stir, bring to a boil, then turn down to medium-low for a gentle simmer.",
-    "Cover and cook, stirring every few minutes, until the pasta is tender and most of the liquid is absorbed, about 15 min. If it looks dry before the pasta is done, add a splash of water.",
-    "While it simmers, shake the lemon juice, 3 Tbsp oil, Dijon, salt and pepper in a jar. Toss with the lettuce and cucumbers right before serving and top with shaved Parmesan.",
-    "Take the pot off the heat and stir in the 1/2 cup Parmesan. Serve topped with more Parmesan and parsley, red pepper flakes at the table."
-   ],
-   "reuse": "Shares onions, carrots, celery and the BOGO broth with Wed, the Parmesan with Mon and Wed, lemons and parsley with every night. Leftovers reheat well for lunch.",
-   "source": "https://www.skinnytaste.com/turkey-bolognese/"
-  },
-  {
-   "day": "Wed",
-   "name": "Chicken Noodle Soup with Carrots, Celery & Egg Noodles",
-   "protein": "chicken (Monday's)",
-   "mealType": "Soup",
-   "blurb": "THE DEAL: no new protein. It uses the second pack of Monday's BOGO GreenWise chicken, with Pacific Foods broth BOGO and White Mountain bread at $2.99. Thyme and oregano, chunky carrots and celery, wide egg noodles and a lot of chicken, finished with lemon and parsley. Fastest night of the week.",
-   "serves": 4,
-   "active": "20 min",
-   "total": "40 min",
-   "warn": "The recipe simmers raw chicken thighs in the pot for 30 min; this version skips that because Monday's chicken is already cooked, so it uses all broth instead of half water, and the chicken goes in at the end just to heat through. Recipe x1.5 with about twice the chicken. Leftovers: store the noodles separately from the soup or they bloat overnight.",
-   "image": "https://www.recipetineats.com/tachyon/2015/12/Chicken-Vegetable-Noodle-Soup_2.jpg",
-   "alt": "White Dutch oven full of chicken noodle soup with wide egg noodles, shredded chicken, carrots and celery",
-   "ingredients": [
-    {
-     "group": "Soup (recipe x1.5)",
-     "items": [
-      "2 Tbsp olive oil",
-      "1 yellow onion, diced",
-      "3 garlic cloves, crushed",
-      "1 Tbsp dried thyme",
-      "1 Tbsp dried oregano",
-      "3 cups roughly chopped celery (about 6 ribs)",
-      "3 cups roughly chopped carrots (about 5 medium)",
-      "8 cups chicken broth (2 cartons)",
-      "1 cup water",
-      "9 oz wide egg noodles (three quarters of the bag)",
-      "About 6 cups shredded cooked chicken (Monday's plain chicken)",
-      "Salt and pepper",
-      "1/4 cup chopped parsley",
-      "Juice of 1/2 lemon (our addition)"
-     ]
-    },
-    {
-     "group": "To serve",
-     "items": [
-      "White Mountain bread, sliced, with butter",
-      "Grated Parmesan (optional)",
-      "Hot sauce on the side"
-     ]
-    }
-   ],
-   "directions": [
-    "Heat the oil in a Dutch oven or large pot over medium-low. Add the onion, garlic, thyme and oregano and cook 2 min.",
-    "Add the celery and carrots (rough chunks, not a fine dice, so they don't go mushy) and cook 3 min.",
-    "Add a splash of the broth and scrape the bottom of the pot, then pour in the rest of the broth and the water.",
-    "Turn the heat up to medium, bring to a simmer, cover and cook about 15 min, until the carrots are tender.",
-    "Add the egg noodles and cook until just tender, following the time on the bag (usually 6-8 min).",
-    "Stir in the shredded chicken and heat through, 2 min. Season with salt and pepper; boxed broth varies, so taste first.",
-    "Stir in the lemon juice and parsley. Serve with the bread, Parmesan and hot sauce at the table."
-   ],
-   "reuse": "Eats Monday's plain chicken. Finishes the carrots, celery and onions from Tue and uses the second and third cartons of BOGO broth.",
-   "source": "https://www.recipetineats.com/chicken-and-vegetable-noodle-soup/"
-  },
-  {
-   "day": "Thu",
-   "name": "Pork Tenderloin with Creamy Mustard Sauce, Mashed Potatoes & Garlic Broccoli",
-   "protein": "pork",
-   "mealType": "Skillet + oven",
-   "blurb": "THE DEAL: Publix extra lean pork tenderloin, $4.99/lb, plus the rest of the $4.99 russets and the $6.99 broccoli florets. Two tenderloins seared in a skillet and finished in the oven, then a three-minute Dijon and whole grain mustard pan sauce made in the same skillet. Mashed potatoes to catch the sauce and garlicky broccoli next to it.",
-   "serves": 4,
-   "active": "35 min",
-   "total": "45 min",
-   "warn": "Use a thermometer: tenderloin is lean and overcooks fast. Pull it at 145-149°F (a faint blush of pink); for no pink at all go 3 min longer to 155°F. The sauce is 1/2 cup cream across the whole table, a spoonful each. Parsley replaces the recipe's tarragon (the recipe lists all-parsley as an option). The skillet handle will be oven-hot when you make the sauce; leave a towel on it.",
-   "image": "https://www.recipetineats.com/tachyon/2021/05/Pork-Tenderloin-with-Creamy-Mustard-Sauce_4.jpg",
-   "alt": "Sliced seared pork tenderloin drizzled with creamy whole grain mustard sauce, with mashed potato and greens",
-   "ingredients": [
-    {
-     "group": "Pork (as written, for 2 tenderloins)",
-     "items": [
-      "2 pork tenderloins (about 2 1/2 lb total), silver skin trimmed",
-      "1 tsp kosher salt",
-      "1 tsp black pepper",
-      "2 Tbsp vegetable or olive oil"
-     ]
-    },
-    {
-     "group": "Creamy mustard sauce",
-     "items": [
-      "1/2 cup heavy cream",
-      "1 Tbsp Dijon mustard",
-      "1 Tbsp whole grain mustard (or 1/2 Tbsp more Dijon)",
-      "4 tsp finely chopped parsley",
-      "1/2 tsp kosher salt",
-      "1/2 tsp black pepper",
-      "1-2 Tbsp water, as needed"
-     ]
-    },
-    {
-     "group": "Mashed potatoes (our side)",
-     "items": [
-      "About 2 lb russet potatoes (the rest of the bag), peeled, in 1 1/2-inch chunks",
-      "4 Tbsp butter",
-      "The other 1/2 cup heavy cream plus about 1/2 cup milk, warmed",
-      "1 tsp kosher salt, pepper"
-     ]
-    },
-    {
-     "group": "Garlic broccoli (our side)",
-     "items": [
-      "1 lb broccoli florets (the rest of the bag)",
-      "1 Tbsp butter or olive oil, 3 garlic cloves, sliced",
-      "Juice of 1/2 lemon, salt"
-     ]
-    }
-   ],
-   "directions": [
-    "Heat the oven to 390°F. Put the potatoes in a pot of cold salted water, bring to a boil and cook 15-18 min, until a knife slides in easily.",
-    "Sprinkle the tenderloins all over with 1 tsp salt and 1 tsp pepper.",
-    "Heat the oil in a large oven-proof skillet over medium-high. Sear the pork until golden on all four sides, about 5 min total.",
-    "Move the skillet to the oven and roast 13-18 min, until a thermometer in the thickest part reads 145-149°F. Start checking at 12 min; Publix tenderloins run a bit over 1 lb each.",
-    "Move the pork to a rack or plate and rest 5 min.",
-    "Drain the potatoes and mash with the butter, warm cream and milk, salt and pepper.",
-    "Broccoli: in a second skillet, melt the butter over medium-high, add the broccoli and a pinch of salt, cook 2 min, add the garlic and 1/4 cup water, cover and steam 3-4 min. Finish with the lemon juice.",
-    "Sauce: set the pork skillet over medium heat (careful, hot handle). Add 1/2 cup cream and both mustards and stir, scraping up the browned bits. When it is hot but not simmering, stir in 1/2 tsp salt, 1/2 tsp pepper and the parsley. Thin with a little water if it is too thick.",
-    "Slice the pork about 3/4 inch thick and serve over the mash with the sauce spooned on, broccoli alongside."
-   ],
-   "reuse": "Finishes Monday's russets and broccoli florets, the parsley and the last lemon. The half-pint of cream splits between the sauce and the mash.",
-   "source": "https://www.recipetineats.com/pork-tenderloin-with-creamy-mustard-sauce/"
-  }
- ]
+  ]
 }
